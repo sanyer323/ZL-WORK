@@ -297,3 +297,5 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 ## 仿真视频成片（2026-11-25）
 - **拍摄地点栏 ≠ Featured places**：SHOW MORE 的 Video location 是手填标签，未列出/私密观看页也会露；公开片还会进其它 Google 产品和 API。工业讲解默认空着，不要填工厂/客户现场
 - **社区帖通知 ≠ 成片上传通知**：帖走 Create post / Posts 页，铃是 3 天 1 条，不是 License 那格、也不是成片 24 小时 3 条。不要拿帖去铃未列出培训片。细则在 `智库/视频制作/`
+## 仿真视频成片（2026-11-29）
+- **品牌内容披露 ≠ AI use**：SHOW MORE 的付费推广（有对价才勾）和 Attributes 的 AI use 是两格。工业讲解点到 Fisher / SAMSON / NAMUR 不要勾付费推广；机理仿真 + 系统旁白 AI use 仍选 No（10-07）。细则在 `智库/视频制作/`
