@@ -1,12 +1,12 @@
 # 假设-EQ · 绿债科创债民企债发行人手续费或债券现券约定购回结算费暂免窗在表载 2026-12-31 后误恢复全额（费用层，不是可转债回售经手，也不是 101/118 经手延期）
 
 更新：2026-12-01  
-来源：总管线 / 基线 main HEAD=`6df3a1942b091ff8e8e8fc6e7a3a5be0f0b17846`（PR#269 合入，只改工业定位器罐与 domain-think-tank 工业日程；tree=`e7a3c34e0f812b4c03237b787338f9111c286480`；金融树相对 PR#268 merge=`ad2979c5ad0fc744d2840dbaddcef552bfe6c185` 零改；《事实与坑》SHA256=`186df716fc1e17dd9f7eb937cbefed18623a510d60c2b17498968e9a7183dccf` / 427253B）；口径用「诚实锚」「收讫」「暂缓」（讫=U+8BAB）；`claim_item_passed=False`；不另设通过档；**不改已冻假设页**；**零改 V**；**零改 CZ**；**零改 EG**；**零改 DO**；**零改 EK**；**零改 EJ**；**零改 EL**；**零改 EM**；**零改 EN**；**零改 EO**；**零改 EP**；**零改 CY**；**零改 EH**；**零改 U**；**零改 S**；**零改 T**；**零改 AX**；**零改假设-E**；亦不改其他已存在假设页；清单 #151=EP（第 1703 行，A/D–EP纸面齐），本页占用 **#152=EQ**；不预留 #153；不写下一字母。字母依据：仓内 `假设-<字母>` 文件与《清单与配方》引用的双字母 E 序列止于 EP（`假设-EL-约定购回过户费误套或忽略上限或沪深合成.md` #147、`假设-EM-股票期权结算费误套经手或过户或标的合成.md` #148、`假设-EN-现金选择权结算费误套过户或成交结算或权证结算或沪深合成.md` #149、`假设-EO-A股流通股非交易过户费误套交易过户或忽略上限或沪深合成.md` #150、`假设-EP-AB股同时分红手续费误合并或误套他行.md` #151）。立本页前无 `假设-EQ*` 文件，清单无 #152 编号行。按既有字母序，EP 之后第一个未用值是 EQ。总管指定字母 EQ。短要点阶段「不预留 #152」只约束未立页；本页落草稿即占用 #152，不预留 #153。**双字母 EQ ≠ 单字母假设-E**（仓内已有 `假设-E-整手与科创板200股.md`）。**EQ ≠ EP ≠ EO ≠ EN ≠ EM ≠ EL ≠ EK**。**实验字母 EQ ≠ 单字母 E**。  
-状态：**草稿·待入库预检**（结论栏空；三条尚未冻；禁止标纸面齐；禁止写成 A/D–EQ纸面齐；禁止把「表载 2026-12-31 结束后恢复全额」或「续窗铺到可转债发行人三项」或「把专文当成 DO 回售经手续窗或 101/118 经手延期」当诚实锚；禁止与 EK 债券现券经手、DO 沪市可转债回售经手、EJ 约定购回经手、EL 约定购回过户、EP 分红分别计算键双挂；本页不开回测；不建实验目录；不开户；不催 8765；不写当日行情）
+来源：总管线 / 基线 main HEAD=`6df3a1942b091ff8e8e8fc6e7a3a5be0f0b17846`（PR#269 合入，只改工业定位器罐与 domain-think-tank 工业日程；tree=`e7a3c34e0f812b4c03237b787338f9111c286480`；金融树相对 PR#268 merge=`ad2979c5ad0fc744d2840dbaddcef552bfe6c185` 零改；《事实与坑》SHA256=`186df716fc1e17dd9f7eb937cbefed18623a510d60c2b17498968e9a7183dccf` / 427253B）；口径用「诚实锚」「收讫」「暂缓」（讫=U+8BAB）；`claim_item_passed=False`；不另设通过档；**不改已冻假设页**；**零改 V**；**零改 CZ**；**零改 EG**；**零改 DO**；**零改 EK**；**零改 EJ**；**零改 EL**；**零改 EM**；**零改 EN**；**零改 EO**；**零改 EP**；**零改 CY**；**零改 EH**；**零改 U**；**零改 S**；**零改 T**；**零改 AX**；**零改假设-E**；亦不改其他已存在假设页；清单 #151=EP（第 1703 行，A/D–EP纸面齐），本页占用 **#152=EQ**；不预留 #153；不写下一字母。字母依据：仓内 `假设-<字母>` 文件与《清单与配方》引用的双字母 E 序列止于 EP（`假设-EL-约定购回过户费误套或忽略上限或沪深合成.md` #147、`假设-EM-股票期权结算费误套经手或过户或标的合成.md` #148、`假设-EN-现金选择权结算费误套过户或成交结算或权证结算或沪深合成.md` #149、`假设-EO-A股流通股非交易过户费误套交易过户或忽略上限或沪深合成.md` #150、`假设-EP-AB股同时分红手续费误合并或误套他行.md` #151）。立本页前无 `假设-EQ*` 文件，清单无 #152 编号行。按既有字母序，EP 之后第一个未用值是 EQ。总管指定字母 EQ。短要点阶段「不预留 #152」只约束未立页；本页落草稿即占用 #152，不预留 #153。**双字母 EQ ≠ 单字母假设-E**（仓内已有 `假设-E-整手与科创板200股.md`）。**EQ ≠ EP ≠ EO ≠ EN ≠ EM ≠ EL ≠ EK**。**实验字母 EQ ≠ 单字母 E**。三冻基线 main HEAD=`10841d17baf55499d268bd69e791feee09fc70d0`（PR#270 合仓）。  
+状态：**预检有条件通过·三条已冻·待复检**（结论栏空；禁止标纸面齐；禁止写成 A/D–EQ纸面齐；禁止把「表载 2026-12-31 结束后恢复全额」或「续窗铺到可转债发行人三项」或「把专文当成 DO 回售经手续窗或 101/118 经手延期」当诚实锚；禁止与 EK 债券现券经手、DO 沪市可转债回售经手、EJ 约定购回经手、EL 约定购回过户、EP 分红分别计算键双挂；本页不开回测；不建实验目录；不开户；不催 8765；不写当日行情）
 
 > 增量笔记。不荐股、不写买卖标的/仓位、不依赖聚宽真数、不跑回测结论。与 `口径.md` / `事实与坑.md` / `清单与配方.md` 对齐；清单开跑前本序号挂实验 EQ（#152）。一句话误开：回测成本模块若只按两表 2026-01-01 版仍写的「至 2026 年 12 月 31 日」在 2027-01-01 起对绿色公司债券、科技创新公司债券、民营企业公司债券（不含可转换公司债券）恢复计收中国结算证券登记费、派息兑付手续费、赎回回售手续费，或对债券、资产支持证券现券交易及约定购回式交易恢复计收结算费（天真），或把 2026-11-22 专文的继续暂免铺到可转换公司债券发行人三项、或铺成假设-DO 的沪市可转债回售经手暂免、或铺成 上证发〔2022〕101 号 / 118 号 经手延期（误套），相对「2027-01-01 至 2028-12-31 按该专文继续暂免；缺债券类别或民企申报则 skip；2028-12-31 之后 skip」的 PIT 诚实组，会系统性改写 2027-01-01 至 2028-12-31 的费用——天真组偏高，把续窗铺到专文未覆盖的可转债发行人三项或经手层则偏低。**禁把 EK/DO/EJ/EL/EP 混读升格进 `eq0_primary_demo`**。表载结束后恢复全额、把续窗铺到可转债发行人三项、把专文当成 DO 回售经手续窗或 101/118 经手延期，只作同一误开的并列形态，不另挂第二主键。
 
-> **字母消歧（硬）**：本页**实验字母 EQ** ≠ 费用/显著性参数 **`params.Y`**（相对门槛，与 G/N/Y2 同族；占位 0.02；**三条尚未冻**；**params.Y ≠ 实验字母 EQ**；**尤重：`params.Y` 的 0.02 ≠ 任何千分比费率**；**禁把占位读成暂免窗日期**）≠ **`params.G`**（占位 0.01；**params.G ≠ 实验字母 EQ**；**params.G ≠ 假设-G**）≠ **`params.N`**（占位 0.05；**尤重：`params.N` 的 0.05 ≠ 派息兑付或赎回回售 0.05‰**）≠ **`params.Y2`**（占位 0.015；**params.Y2 ≠ 实验字母 EQ**）≠ **单字母假设-E**（整手与科创板 200 股；仓内已有 `假设-E-整手与科创板200股.md`；**双字母 EQ ≠ 单字母假设-E**）≠ **假设-EP**（同一家公司 A 股、B 股同时分红分别计算；**零改 EP**；**EQ≠EP**）≠ **假设-EO**（A 股流通股非交易过户；**零改 EO**；**EQ≠EO**）≠ **假设-EN**（现金选择权结算费；**零改 EN**；**EQ≠EN**）≠ **假设-EM**（股票期权结算费；**零改 EM**；**EQ≠EM**）≠ **假设-EL**（约定购回过户；**零改 EL**；**EQ≠EL**）≠ **假设-EK**（债券现券及资产支持证券的交易所经手费；**零改 EK**；**EQ≠EK**）≠ **假设-EJ**（约定购回经手费；**零改 EJ**；**EQ≠EJ**）≠ **假设-DO**（沪市可转债回售经手费暂免；**零改 DO**；**EQ≠DO**）≠ **假设-V**（股票印花税切日；**零改 V**；**EQ≠V**）≠ **假设-CZ**（CDR 能否成交；**零改 CZ**；**EQ≠CZ**）≠ **假设-EG**（CDR 二级过户；**零改 EG**；**EQ≠EG**）。**硬分列：EQ≠EK≠DO≠EJ≠EL≠EP≠V≠CZ≠EG**。**双字母 EQ ≠ 单字母假设-E**。**须沪深分列，禁止写成「沪深均为」**。
+> **字母消歧（硬）**：本页**实验字母 EQ** ≠ 费用/显著性参数 **`params.Y`**（相对门槛，与 G/N/Y2 同族；占位 0.02；**本轮不冻，尚未冻**；**params.Y ≠ 实验字母 EQ**；**尤重：`params.Y` 的 0.02 ≠ 任何千分比费率**；**禁把占位读成暂免窗日期**）≠ **`params.G`**（占位 0.01；**params.G ≠ 实验字母 EQ**；**params.G ≠ 假设-G**）≠ **`params.N`**（占位 0.05；**尤重：`params.N` 的 0.05 ≠ 派息兑付或赎回回售 0.05‰**）≠ **`params.Y2`**（占位 0.015；**params.Y2 ≠ 实验字母 EQ**）≠ **单字母假设-E**（整手与科创板 200 股；仓内已有 `假设-E-整手与科创板200股.md`；**双字母 EQ ≠ 单字母假设-E**）≠ **假设-EP**（同一家公司 A 股、B 股同时分红分别计算；**零改 EP**；**EQ≠EP**）≠ **假设-EO**（A 股流通股非交易过户；**零改 EO**；**EQ≠EO**）≠ **假设-EN**（现金选择权结算费；**零改 EN**；**EQ≠EN**）≠ **假设-EM**（股票期权结算费；**零改 EM**；**EQ≠EM**）≠ **假设-EL**（约定购回过户；**零改 EL**；**EQ≠EL**）≠ **假设-EK**（债券现券及资产支持证券的交易所经手费；**零改 EK**；**EQ≠EK**）≠ **假设-EJ**（约定购回经手费；**零改 EJ**；**EQ≠EJ**）≠ **假设-DO**（沪市可转债回售经手费暂免；**零改 DO**；**EQ≠DO**）≠ **假设-V**（股票印花税切日；**零改 V**；**EQ≠V**）≠ **假设-CZ**（CDR 能否成交；**零改 CZ**；**EQ≠CZ**）≠ **假设-EG**（CDR 二级过户；**零改 EG**；**EQ≠EG**）。**硬分列：EQ≠EK≠DO≠EJ≠EL≠EP≠V≠CZ≠EG**。**双字母 EQ ≠ 单字母假设-E**。**须沪深分列，禁止写成「沪深均为」**。
 
 ### 专节 · 双字母 EQ ≠ 单字母假设-E；且 ≠ EK / DO / EJ / EL / EP（硬）
 
@@ -27,10 +27,10 @@
 | 题面 铺到可转债发行人三项 | 把续窗铺到可转换公司债券的证券登记费、派息兑付手续费、赎回回售手续费 | 误套（i）。专文第一、二条写明不含可转换公司债券 |
 | 题面 铺成 DO 续窗 | 把专文当成沪市可转债回售经手暂免的续窗 | 误套（ii）。层错读。按字段或 handoff 报错，不把经手金额算进本页主键。不得改变 DO 已冻锚 |
 | 题面 铺成 101/118 | 把专文铺成 上证发〔2022〕101 号 / 118 号 经手延期 | 误套（iii）。文号错读。按字段或 handoff 报错。不得改变 EK 已冻锚 |
-| 主演示 | （各页自有；本页不引用覆盖） | `invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（**建议**单一主报，单挂写死；**尚未冻**；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`；禁与 EK / DO / EJ / EL / EP 键双挂） |
+| 主演示 | （各页自有；本页不引用覆盖） | `invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（**已冻**单一主报，单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`；禁与 EK / DO / EJ / EL / EP 键双挂） |
 | 文档 | 清单实验 EK / DO / EJ / EL / EP 及上表各页（**只读；禁止改写**） | `假设-EQ-绿债民企债暂免窗表载结束后误恢复全额.md`（新建） |
 
-**禁止**：把诚实锚收成「沪深均为」一句；只按表载 2026-12-31 在续窗内恢复全额；把续窗铺到可转换公司债券发行人三项；把「不含可转换公司债券」自动铺到第三条结算费；把专文当成 DO 回售经手续窗或 101/118 经手延期；把 2026-11-22 专文与 2025-03-21 同题专文合成一句；发明 2028-12-31 之后已恢复或永久暂免；发明沪市债券现券结算费专行或与深市同档；缺民企「向证券交易所申报企业性质」仍按已暂免写死；把 `params.Y` 的 0.02 读成任何千分比费率；把 `params.N` 的 0.05 读成派息兑付或赎回回售 0.05‰；把占位 `0.02/0.01/0.05/0.015` 读成暂免窗日期；标纸面齐；写成 A/D–EQ纸面齐；把三条建议写成已冻；预留 #153；改选 B2/B3；重开基金分红暂免专页；开真数/回测/实盘；建实验目录；催 8765。本页主键只用 `eq0_primary_demo` / `eq1` / `eq2` 与 `csdc_bond_exemption_*`。不要只写裸 `eq0=`。短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`。
+**禁止**：把诚实锚收成「沪深均为」一句；只按表载 2026-12-31 在续窗内恢复全额；把续窗铺到可转换公司债券发行人三项；把「不含可转换公司债券」自动铺到第三条结算费；把专文当成 DO 回售经手续窗或 101/118 经手延期；把 2026-11-22 专文与 2025-03-21 同题专文合成一句；发明 2028-12-31 之后已恢复或永久暂免；发明沪市债券现券结算费专行或与深市同档；缺民企「向证券交易所申报企业性质」仍按已暂免写死；把 `params.Y` 的 0.02 读成任何千分比费率；把 `params.N` 的 0.05 读成派息兑付或赎回回售 0.05‰；把占位 `0.02/0.01/0.05/0.015` 读成暂免窗日期；标纸面齐；写成 A/D–EQ纸面齐；把已冻三条改回未冻；把 Y/G/N/Y2 占位 0.02/0.01/0.05/0.015 本轮写成已冻；预留 #153；改选 B2/B3；重开基金分红暂免专页；开真数/回测/实盘；建实验目录；催 8765。本页主键只用 `eq0_primary_demo` / `eq1` / `eq2` 与 `csdc_bond_exemption_*`。不要只写裸 `eq0=`。短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`。
 
 ---
 
@@ -40,27 +40,28 @@
 
 本题是**费用层（中国结算发行人三项手续费，以及债券、资产支持证券现券与约定购回的结算费）**。不是交易所经手费，也不是约定购回过户费，也不是可转债回售经手费。不是 101/118 经手延期。
 
-核对日方向（建议，尚未冻）：`asof_check_date` 建议 `2026-12-01`（核对日≠切日；本轮核对日，不是切日；专文打开时间 2026-12-01 22:10:39 Asia/Shanghai）。本页 PIT 窗只钉专文已写的 2027-01-01 至 2028-12-31（Asia/Shanghai）。表载窗仍写到 2026-12-31，与专文衔接，中间不另发明空档。2026-12-31 及以前仍按已写入的表载窗，不重开 EK/DO。2028-12-31 之后按哪一档，专文未写，不足，主报 skip，不发明已恢复或永久暂免。
+核对日方向（已冻）：`asof_check_date=2026-12-01`（核对日≠切日；本轮核对日，不是切日；专文打开时间 2026-12-01 22:10:39 Asia/Shanghai）。本页 PIT 窗只钉专文已写的 2027-01-01 至 2028-12-31（Asia/Shanghai）。表载窗仍写到 2026-12-31，与专文衔接，中间不另发明空档。2026-12-31 及以前仍按已写入的表载窗，不重开 EK/DO。2028-12-31 之后按哪一档，专文未写，不足，主报 skip，不发明已恢复或永久暂免。
 
-证伪方向：样本内满足主报条件的续窗事件中，天真组与诚实组之差全为 0，且误套形态在现有编码中不存在，则本假设在该样本下不成立。若此后另有官方专文改写 2027-01-01 至 2028-12-31 的范围或截止日，以新专文为准，本页作废。oos 四日期与最小样本数未写死之前，不得建实验目录、不得开工回测。本页不发明这四个日期，也不发明最小样本数。
+证伪方向：样本内满足主报条件的续窗事件中，天真组与诚实组之差全为 0，且误套形态在现有编码中不存在，则本假设在该样本下不成立。若此后另有官方专文改写 2027-01-01 至 2028-12-31 的范围或截止日，以新专文为准，本页作废。oos 四日期与最小样本数未写死之前，不得建实验目录、不得开工回测。本页不发明这四个日期，也不发明最小样本数。样本为空或不足时结论只记「不足」，不得记为假设不成立，也不得记为已过。
 
 ---
 
 ## 2. 口径与可检验设计（纸面骨架）
 
-### 2.1 建议键（拉数前待预检；本页不开跑；Y/G/N/Y2 · eq0 与锚 **三条尚未冻**）
+### 2.1 写死键（三条已冻；本页不开跑；Y/G/N/Y2 本轮不冻；eq0 与锚已冻）
 
 ```
-# 配置建议键（见 §7；草稿·待入库预检；下列三条都还没冻，不要写成已冻）
+# 配置写死键（见 §7；预检有条件通过·三条已冻·待复检；eq0 与 csdc_bond_exemption_* 已写死冻结；Y/G/N/Y2 本轮不冻；禁止标纸面齐；不写 A/D–EQ纸面齐）
 # 【消歧】params.Y = 显著性门槛；占位 0.02；**≠ 实验字母 EQ ≠ 单字母假设-E**
 # 【消歧】尤重：params.Y 的 0.02 ≠ 任何千分比费率
 # 【消歧】尤重：params.G 的 0.01 ≠ 假设-G
 # 【消歧】尤重：params.N 的 0.05 ≠ 派息兑付或赎回回售 0.05‰
 # 【消歧】尤重：params.Y2 的 0.015 ≠ 实验字母 EQ
 # 【消歧】禁把占位 0.02/0.01/0.05/0.015 读成费率或暂免窗日期
-# 【消歧】三条尚未冻；禁 null；禁 holdout/OOS 标定；勿改他页已有数值
+# 【消歧】eq0 与 csdc_bond_exemption_* 三条已冻；禁 null；禁 holdout/OOS 标定；勿改他页已有数值
+# 【消歧】params.Y/G/N/Y2 本轮不冻，保持尚未冻
 # 【消歧】口径注释：讫=U+8BAB
-# 【消歧】asof_check_date 建议 2026-12-01；这是本轮核对日，不是切日；核对日≠切日
+# 【消歧】asof_check_date 写死 2026-12-01；这是本轮核对日，不是切日；核对日≠切日
 # 【消歧】锚键名是 csdc_bond_exemption_*，不要写成无前缀，也不要写成 EK/DO/EJ/EL/EP 的键
 # 【消歧】正文键名是 eq0_primary_demo=，不要只写裸 eq0=
 # 【消歧】短要点记 eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row
@@ -79,13 +80,13 @@
 # 【消歧】2028-12-31 之后 skip；不发明已恢复或永久暂免
 # 【消歧】fill=不适用（发行人手续费与结算费，无股票成交腿）；不要写成 next_open
 # 【消歧】fail=skip；页内字段名 fail_policy=skip
-# params.Y2                               占位 0.015（尚未冻）
-# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**尚未冻**；沿用 EL/EM/EP 占位；禁 holdout 反调）
-# params.fill                            建议 不适用（尚未冻；无股票成交腿）
-# params.asof_check_date                  建议 2026-12-01（尚未冻；核对日≠切日；本轮核对日；不是切日）
-# params.fail_policy                      建议 skip（尚未冻；短要点记 fail=skip）
-# params.csdc_bond_exemption_honest       建议 notice_20261122_continue_exempt_20270101_through_20281231_then_skip
-#   诚实锚方向（建议·待冻，三条尚未冻，不要写成已冻）：
+# params.Y2                               占位 0.015（本轮不冻，尚未冻）
+# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；沿用 EL/EM/EP 占位；禁 holdout 反调）
+# params.fill                            写死 不适用（无股票成交腿）
+# params.asof_check_date                  写死 2026-12-01（核对日≠切日；本轮核对日；不是切日）
+# params.fail_policy                      写死 skip（短要点记 fail=skip）
+# params.csdc_bond_exemption_honest       写死 notice_20261122_continue_exempt_20270101_through_20281231_then_skip
+#   诚实锚（三条已冻）：
 #   2027-01-01 至 2028-12-31（Asia/Shanghai）
 #   对绿色公司债券、科技创新公司债券、已申报企业性质的民营企业公司债券（均不含可转换公司债券）
 #   的证券登记费、派息兑付手续费、赎回回售手续费按专文继续暂免
@@ -93,10 +94,10 @@
 #   2026-12-31 及以前仍按已写入的表载窗，不重开 EK/DO
 #   2028-12-31 之后 skip
 #   表载窗与专文衔接，中间不另发明空档
-# params.csdc_bond_exemption_scope        建议 csdc_notice_three_items_issuer_three_fees_and_cash_agreed_repo_settlement_only
+# params.csdc_bond_exemption_scope        写死 csdc_notice_three_items_issuer_three_fees_and_cash_agreed_repo_settlement_only
 #   只覆盖上述专文三条的中国结算费用
 #   交易所经手、约定购回过户、可转债回售经手、A/B 股分红手续费、基金分红暂免不进本页
-# params.csdc_bond_exemption_over_policy  建议 skip_if_class_or_private_declaration_or_business_type_missing
+# params.csdc_bond_exemption_over_policy  写死 skip_if_class_or_private_declaration_or_business_type_missing
 #   禁止只按表载 2026-12-31 在续窗内恢复全额
 #   禁止把续窗铺到可转换公司债券发行人三项
 #   禁止把专文当成 DO 或 101/118 的续窗
@@ -105,34 +106,34 @@
 #   禁止把第一、二条「不含可转换公司债券」自动铺到第三条
 #   缺债券类别、民企申报或业务类型则 skip
 #   沪市债券现券结算费在表上无专行、又无专文以外的沪市依据时，沪市结算费腿 skip
-# params.bond_cash_abs_handling_handoff   建议 ek_page
-# params.cb_putback_handling_handoff      建议 do_page
-# params.agreed_repurchase_handling_handoff 建议 ej_page
-# params.agreed_repurchase_transfer_handoff 建议 el_page
-# params.ab_dividend_fee_handoff          建议 ep_page
-# params.fund_dividend_exempt_handoff     建议 facts_only
-# params.sse_101_118_extension_handoff    建议 unopened
-# params.merge_with_EK                    建议 False
-# params.merge_with_DO                    建议 False
-# params.merge_with_EJ                    建议 False
-# params.merge_with_EL                    建议 False
-# params.merge_with_EP                    建议 False
-# params.merge_with_V                     建议 False
-# params.merge_with_CZ                    建议 False
-# params.merge_with_EG                    建议 False
-# params.merge_with_EM                    建议 False
-# params.merge_with_EN                    建议 False
-# params.merge_with_EO                    建议 False
-# params.merge_with_CY                    建议 False
-# params.merge_with_EH                    建议 False
-# params.merge_with_U                     建议 False
-# params.merge_with_S                     建议 False
-# params.merge_with_T                     建议 False
-# params.merge_with_AX                    建议 False
+# params.bond_cash_abs_handling_handoff   写死 ek_page
+# params.cb_putback_handling_handoff      写死 do_page
+# params.agreed_repurchase_handling_handoff 写死 ej_page
+# params.agreed_repurchase_transfer_handoff 写死 el_page
+# params.ab_dividend_fee_handoff          写死 ep_page
+# params.fund_dividend_exempt_handoff     写死 facts_only
+# params.sse_101_118_extension_handoff    写死 unopened
+# params.merge_with_EK                    写死 False
+# params.merge_with_DO                    写死 False
+# params.merge_with_EJ                    写死 False
+# params.merge_with_EL                    写死 False
+# params.merge_with_EP                    写死 False
+# params.merge_with_V                     写死 False
+# params.merge_with_CZ                    写死 False
+# params.merge_with_EG                    写死 False
+# params.merge_with_EM                    写死 False
+# params.merge_with_EN                    写死 False
+# params.merge_with_EO                    写死 False
+# params.merge_with_CY                    写死 False
+# params.merge_with_EH                    写死 False
+# params.merge_with_U                     写死 False
+# params.merge_with_S                     写死 False
+# params.merge_with_T                     写死 False
+# params.merge_with_AX                    写死 False
 #   全部 merge_with_*=False
-# params.eq0_primary_demo                 建议 invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row
+# params.eq0_primary_demo                 写死 invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row
 #   短要点记 eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row
-#   单一主报，单挂写死；三条尚未冻
+#   已冻单一主报，单挂写死
 #   不要只写裸 eq0=
 #   禁与 EK 债券现券经手、DO 回售经手、EJ 约定购回经手、EL 约定购回过户、EP 分红分别计算键双挂
 #   表载结束后恢复全额、把续窗铺到可转债发行人三项、把专文当成 DO 回售经手续窗或 101/118 经手延期
@@ -148,19 +149,21 @@
 
 | 组 | 角色 | 口径 |
 |----|------|------|
-| EQ0 | 天真 / 表载结束后恢复全额 | 定义：只按两表 2026-01-01 版「至 2026 年 12 月 31 日」，自 2027-01-01 起对专文覆盖范围恢复计收相应中国结算费用。预期差：在 2027-01-01 至 2028-12-31 内，诚实组减天真组 < 0（天真组偏高）；该窗之外主报不比。可检验判据：续窗内逐事件「天真组费用 > 0 且诚实组费用 = 0」与「事件落在专文覆盖范围」一一对应；对应不上即编码错误。主键建议名 `invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（单挂写死；**尚未冻**；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`） |
+| EQ0 | 天真 / 表载结束后恢复全额 | 定义：只按两表 2026-01-01 版「至 2026 年 12 月 31 日」，自 2027-01-01 起对专文覆盖范围恢复计收相应中国结算费用。预期差：在 2027-01-01 至 2028-12-31 内，诚实组减天真组 < 0（天真组偏高）；该窗之外主报不比。可检验判据：续窗内逐事件「天真组费用 > 0 且诚实组费用 = 0」与「事件落在专文覆盖范围」一一对应；对应不上即编码错误。已冻主键 `eq0_primary_demo=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（已冻单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`） |
 | EQ1 | 误套 / 续窗铺错行（不另挂第二主键） | 定义：把专文续窗铺错行，含（i）铺到可转换公司债券的发行人三项；（ii）铺成沪市可转债回售经手暂免的续窗；（iii）铺成 上证发〔2022〕101 号 / 118 号 经手延期。预期差：（i）续窗内诚实组（可转债发行人三项不在第一、二条）减误套组 > 0（误套组偏低）；（ii）（iii）是层或文号错读，按字段或 handoff 报错，不把经手金额算进本页主键。可检验判据：（i）可转债发行人三项在误套组为 0、在诚实组不为 0（若该事件本应计收且未另有专文）；（ii）（iii）不得改变 DO/EK 已冻锚。**EQ1 不升格并列主报** |
 | EQ2 | PIT 诚实 / 按专文三条继续暂免 | 按 honest 键计。预期差：作为基准。可检验判据：抽查事件的费用等于按专文三条与已分列两表手算的结果；2028-12-31 之后的事件主报 skip |
 
 ### 2.3 费率可落点（写明但不真跑）
 
-主窗建议占位、待预检。asof **建议** `2026-12-01`（尚未冻；核对日≠切日；本轮核对日；不是切日；专文打开时间 2026-12-01 22:10:39 Asia/Shanghai）。fill **建议** `不适用`（发行人手续费与结算费，无股票成交腿；不要写成 `next_open`）。fail_policy **建议** `skip`（短要点记 `fail=skip`）。
+主窗三条已冻。asof **写死** `2026-12-01`（核对日≠切日；本轮核对日；不是切日；专文打开时间 2026-12-01 22:10:39 Asia/Shanghai）。fill **写死** `不适用`（发行人手续费与结算费，无股票成交腿；不要写成 `next_open`）。fail_policy **写死** `skip`（短要点记 `fail=skip`）。发行人侧手续费与结算参与人侧结算费不进投资者净值，也不进策略收益。本实验属成本账核对，不得据此给任何收益结论或荐股。
 
 本页不发明新的千分比。深市现行表结算费栏已写下的「按清算金额的 0.0004‰向结算参与人双向收取（每笔最高 40 元）」只作表载对照，暂免注仍写到 2026-12-31；续窗内按专文继续暂免，不把 0.0004‰ 写成 2027-01-01 起已恢复实收。沪市本轮文本层未见对应专行，不足，不发明沪市表行，禁止写成「沪深均为」。`params.Y` 的 0.02 与 `params.N` 的 0.05 是相对门槛占位，不是任何千分比费率，也不是派息兑付或赎回回售 0.05‰。
 
 ### 2.4 oos_split（四日期与最小样本数未写死；不发明数字；禁 holdout 反调）
 
-四日期与最小样本数在拉数前写死（禁 holdout 反调 `eq0_primary_demo` / `params.Y`·G·N·Y2 / 暂免开关 / 桶 / 是否把恢复全额或误套或沪深合成句倒灌进第二主键）。短要点与预检都未给四个具体日期，也未给最小样本数，本页不发明数字。oos 四日期与最小样本数未写死之前，不得建实验目录、不得开工回测。本页不开跑。禁 null。三条尚未冻。
+四日期与最小样本数在拉数前写死（禁 holdout 反调 `eq0_primary_demo` / `params.Y`·G·N·Y2 / 暂免开关 / 桶 / 是否把恢复全额或误套或沪深合成句倒灌进第二主键）。短要点与预检都未给四个具体日期，也未给最小样本数，本页不发明数字。样本为空或不足时结论只记「不足」，不得记为假设不成立，也不得记为已过。条件 4 未写死之前，不得建实验目录、不得开工回测。本页不开跑。禁 null。三条已冻。
+
+条件 5–7 同样在拉数前补齐，本轮不发明数字：债券类别、民企申报、业务类型须是可回溯字段，缺则 skip；沪市结算费腿与 2028-12-31 之后档位保持不足；发行人侧手续费与结算参与人侧结算费不进投资者净值，也不进策略收益。未补完、未写死之前不得建实验目录、不得开工回测。
 
 ---
 
@@ -172,7 +175,7 @@
 
 ### 3.2 失败（假设不成立 / 设计失效）
 
-样本内满足主报条件的续窗事件中，天真组与诚实组之差全为 0，且误套形态在现有编码中不存在，则本假设在该样本下不成立。若此后另有官方专文改写 2027-01-01 至 2028-12-31 的范围或截止日，以新专文为准，本页作废。主差被 EK 的债券现券经手、DO 的回售经手、EJ 的约定购回经手、EL 的约定购回过户或 EP 的分红手续费解释；或 `eq0_primary_demo` 与这些键双挂；或 EQ1 升格并列主报；或把 2028-12-31 写成 DO 的新截止日；或标纸面齐。均算设计失效。
+样本内满足主报条件的续窗事件中，天真组与诚实组之差全为 0，且误套形态在现有编码中不存在，则本假设在该样本下不成立。若此后另有官方专文改写 2027-01-01 至 2028-12-31 的范围或截止日，以新专文为准，本页作废。主差被 EK 的债券现券经手、DO 的回售经手、EJ 的约定购回经手、EL 的约定购回过户或 EP 的分红手续费解释；或 `eq0_primary_demo` 与这些键双挂；或 EQ1 升格并列主报；或把 2028-12-31 写成 DO 的新截止日；或标纸面齐；或样本为空或不足时记成假设不成立或已过。均算设计失效。样本为空或不足时只记「不足」，不得记为假设不成立，也不得记为已过。
 
 ---
 
@@ -180,11 +183,11 @@
 
 同一批事件、同一债券类别与金额、同一折算口径，对照 EQ0 / EQ1 / EQ2，只改是否在续窗内暂免。债券现券经手走 EK，回售经手暂免走 DO，约定购回经手走 EJ，约定购回过户走 EL，A/B 股分红走 EP，都不改。成本差落在中国结算发行人三项与结算费，不进经手层。不把 2026-12-01 核对日当成切日。不开回测，不拉真数，不建实验目录。
 
-### 4.1 分桶（须报；拉数前再定；禁 holdout 改桶）
+### 4.1 分桶（须报；已冻桶名；禁 holdout 改桶）
 
-建议默认桶名（待预检）：`invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row` / `resume_full_charge_after_table_end_20261231` / `spread_extension_to_cb_issuer_three` / `treat_notice_as_do_putback_handling_extension` / `treat_notice_as_sse_101_118_handling_extension` / `merge_sh_sz_exemption_sentence` / `invent_tier_after_20281231` / `spread_exclude_cb_clause_onto_settlement_leg` / `missing_class_or_private_declaration_or_business_type_not_skip`。
+已冻桶名：`invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row` / `resume_full_charge_after_table_end_20261231` / `spread_extension_to_cb_issuer_three` / `treat_notice_as_do_putback_handling_extension` / `treat_notice_as_sse_101_118_handling_extension` / `merge_sh_sz_exemption_sentence` / `invent_tier_after_20281231` / `spread_exclude_cb_clause_onto_settlement_leg` / `missing_class_or_private_declaration_or_business_type_not_skip`。
 
-`invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row` 才是建议的单一主报名（尚未冻，单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`）。自 `resume_full_charge_after_table_end_20261231` 起的其余名字**只作诊断桶**：它们不是并列主报，不得升格，不得双挂。表载结束后恢复全额、把续窗铺到可转债发行人三项、把专文当成 DO 回售经手续窗或 101/118 经手延期，只作同一误开的并列形态。
+`invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row` 才是已冻的单一主报名（已冻单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`）。自 `resume_full_charge_after_table_end_20261231` 起的其余名字**只作诊断桶**：它们不是并列主报，不得升格，不得双挂。表载结束后恢复全额、把续窗铺到可转债发行人三项、把专文当成 DO 回售经手续窗或 101/118 经手延期，只作同一误开的并列形态。
 
 ---
 
@@ -207,7 +210,7 @@
 - 缺债券或资产支持证券类别、绿色/科创/民企标签、民企申报、业务类型或日期，仍不 skip。
 - 把可转债回售经手、约定购回过户或交易所经手误送进本页（应 handoff）。
 - `eq0_primary_demo` 与 EK / DO / EJ / EL / EP 键双挂；EQ1 升格并列主报。
-- 改已有假设页；改清单既有行；改选 B2/B3；重开基金分红暂免专页；标纸面齐；把三条建议写成已冻；预留 #153；建实验目录；开真数/回测/实盘；催 8765；写当日行情。
+- 改已有假设页；改清单既有行；改选 B2/B3；重开基金分红暂免专页；标纸面齐；把已冻三条改回未冻；把 Y/G/N/Y2 占位 0.02/0.01/0.05/0.015 本轮写成已冻；预留 #153；建实验目录；开真数/回测/实盘；催 8765；写当日行情。
 
 ---
 
@@ -242,18 +245,18 @@
 
 ## 7. 回测配置骨架（纸面；本页不开回测）
 
-- **建议键摘要（三条尚未冻，不要写成已冻）**：`fill=不适用`；`asof_check_date=2026-12-01`（核对日≠切日）；`fail_policy=skip`（短要点记 `fail=skip`）；`csdc_bond_exemption_honest=notice_20261122_continue_exempt_20270101_through_20281231_then_skip`；`csdc_bond_exemption_scope=csdc_notice_three_items_issuer_three_fees_and_cash_agreed_repo_settlement_only`；`csdc_bond_exemption_over_policy=skip_if_class_or_private_declaration_or_business_type_missing`；`eq0_primary_demo=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`）。
-- `params.Y/G/N/Y2` **占位** `0.02/0.01/0.05/0.015`（相对门槛；**三条尚未冻**；**params.Y/G/N/Y2 ≠ 实验字母 EQ ≠ 单字母假设-E**；**params.Y 的 0.02 ≠ 任何千分比费率**；**params.N 的 0.05 ≠ 派息兑付或赎回回售 0.05‰**；禁把占位读成费率或暂免窗日期；禁 null；禁 holdout 反调）。
-- handoff：`bond_cash_abs_handling_handoff=ek_page`；`cb_putback_handling_handoff=do_page`；`agreed_repurchase_handling_handoff=ej_page`；`agreed_repurchase_transfer_handoff=el_page`；`ab_dividend_fee_handoff=ep_page`；`fund_dividend_exempt_handoff=facts_only`；`sse_101_118_extension_handoff=unopened`。全部 `merge_with_*=False`。
-- oos_split 四日期与最小样本数未写死，不发明数字。未写死之前不得建实验目录、不得开工回测。不写下一字母。不预留 #153。
-- **本页不开回测**；不拉真数；不做实盘；不开户；不催 8765；不写当日行情；不建实验目录；不落预检/复检稿；不改 risk_notes。真数仍停。基线 HEAD=`6df3a1942b091ff8e8e8fc6e7a3a5be0f0b17846`。**零改 V / CZ / EG / DO / EK / EJ / EL / EM / EN / EO / EP / CY / EH / U / S / T / AX** 及其他已存在假设页，含假设-E。**不改清单 #152 以外的行**。**不改《事实与坑》旧句**（只在 2026-11-23「未核死」句后加一句索引）。不改选 B2/B3。不重开基金分红暂免专页。
-- `claim_item_passed=False`。不另设通过档。禁止标纸面齐。禁止写成 A/D–EQ纸面齐。
+- **写死键摘要（三条已冻）**：`fill=不适用`；`asof_check_date=2026-12-01`（核对日≠切日）；`fail_policy=skip`（短要点记 `fail=skip`）；`csdc_bond_exemption_honest=notice_20261122_continue_exempt_20270101_through_20281231_then_skip`；`csdc_bond_exemption_scope=csdc_notice_three_items_issuer_three_fees_and_cash_agreed_repo_settlement_only`；`csdc_bond_exemption_over_policy=skip_if_class_or_private_declaration_or_business_type_missing`；`eq0_primary_demo=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`（已冻单挂写死；短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`）。
+- `params.Y/G/N/Y2` **占位** `0.02/0.01/0.05/0.015`（相对门槛；**本轮不冻，尚未冻**；**params.Y/G/N/Y2 ≠ 实验字母 EQ ≠ 单字母假设-E**；**params.Y 的 0.02 ≠ 任何千分比费率**；**params.N 的 0.05 ≠ 派息兑付或赎回回售 0.05‰**；禁把占位读成费率或暂免窗日期；禁 null；禁 holdout 反调）。
+- handoff 7 键写死：`bond_cash_abs_handling_handoff=ek_page`；`cb_putback_handling_handoff=do_page`；`agreed_repurchase_handling_handoff=ej_page`；`agreed_repurchase_transfer_handoff=el_page`；`ab_dividend_fee_handoff=ep_page`；`fund_dividend_exempt_handoff=facts_only`；`sse_101_118_extension_handoff=unopened`。`merge_with_*` 17 键全部写死 `False`（含 EP/EO/EN，不必再补）。
+- 条件 4–7 拉数前补齐，本轮不发明数字。条件 4：oos_split 四日期与最小样本数未写死。条件 5：债券类别、民企申报、业务类型须落到可回溯字段，缺则 skip。条件 6：沪市结算费腿与 2028-12-31 之后档位保持不足。条件 7：发行人侧手续费与结算参与人侧结算费不进投资者净值，也不进策略收益。未补完、未写死之前不得建实验目录、不得开工回测。样本为空或不足只记「不足」，不得记为假设不成立，也不得记为已过。不写下一字母。不预留 #153。
+- **本页不开回测**；不拉真数；不做实盘；不开户；不催 8765；不写当日行情；不建实验目录。真数仍停。三冻基线 HEAD=`10841d17baf55499d268bd69e791feee09fc70d0`。首次入库基线 HEAD=`6df3a1942b091ff8e8e8fc6e7a3a5be0f0b17846`。预检稿 `experiments/backtest/A_limit_up_fill/risk_notes/预检-假设EQ-20261201.md`（SHA256=`7d306b42229adae4d48c81802e2387ef8fd84e67bcae88e198b800c28ffb1ffe`）。**零改 V / CZ / EG / DO / EK / EJ / EL / EM / EN / EO / EP / CY / EH / U / S / T / AX** 及其他已存在假设页，含假设-E。**不改清单 #152 以外的行**。**不改《事实与坑》**。不改选 B2/B3。不重开基金分红暂免专页。
+- `claim_item_passed=False`。不另设通过档。状态=**预检有条件通过·三条已冻·待复检**。禁止标纸面齐。未标纸面齐。不写 A/D–EQ纸面齐。
 
 ---
 
 ## 8. 结论
 
-（空；**草稿·待入库预检**；三条尚未冻；禁止标纸面齐。）
+（空；**预检有条件通过·三条已冻·待复检**。**禁止标纸面齐**。**未标纸面齐**。**不写 A/D–EQ纸面齐**。）
 
 曾考虑但不立、不升格：11-12 已穷尽的六类专项直链，本轮只读核稿，不重翻该批目录或直链，六类仍标仍未打开，不得写成已核无此。基金分红暂免无新官方专文，不重开专页。深市境外上市公司非境外上市股份分红 0.35‰、存托凭证登记费 0.001 元/份仍是《事实与坑》未核死项，切日不住或定义不足，不为本轮起考拼薄页。2026-11-13 五件指南修订通知不是本页主键；半日市实施「以香港结算正式通告为准」，切日不住；深市 H 股“全流通”通知写股份托管费拟自 2026-12-01 与香港结算同步调整，但新费率未写进通知正文，附件 PDF 本轮未打开，不足，不另立第二专页。不改选 B2/B3。
 
@@ -263,4 +266,5 @@
 
 | 日期 | 变更 |
 |------|------|
+| 2026-12-01 | 风控预检补丁·冻结三条写死。状态=预检有条件通过·三条已冻·待复检。禁止标纸面齐。不写 A/D–EQ纸面齐。依据 `experiments/backtest/A_limit_up_fill/risk_notes/预检-假设EQ-20261201.md`（SHA256=`7d306b42229adae4d48c81802e2387ef8fd84e67bcae88e198b800c28ffb1ffe`）。三冻基线 main HEAD=`10841d17baf55499d268bd69e791feee09fc70d0`。① `eq0_primary_demo=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row` 已冻单挂；诊断桶不升格；EQ1 不升格。② `csdc_bond_exemption_honest=notice_20261122_continue_exempt_20270101_through_20281231_then_skip` / `csdc_bond_exemption_scope=csdc_notice_three_items_issuer_three_fees_and_cash_agreed_repo_settlement_only` / `csdc_bond_exemption_over_policy=skip_if_class_or_private_declaration_or_business_type_missing` 与 `asof_check_date=2026-12-01`（核对日≠切日）/ `fill=不适用` / `fail_policy=skip` 写死。`merge_with_*` 17 键全部 False，含 EP/EO/EN，不必再补。③ `params.Y/G/N/Y2=0.02/0.01/0.05/0.015` 本轮不冻，不写成已冻；禁把占位读成费率或暂免窗日期。条件 4–7（oos 四日期与最小样本数、债券类别/民企申报/业务类型字段、沪市结算费腿与 2028-12-31 之后档位保持不足、本费用列不进投资者净值/策略收益）拉数前补齐；未补完、未写死之前不得建实验目录、不得开工回测。本轮不发明数字。样本空只记不足。`claim_item_passed=False`。不预留 #153。不写下一字母。 |
 | 2026-12-01 | 新建纸面草稿（首次入库）；状态=草稿·待入库预检；三条尚未冻；禁止标纸面齐。绿债科创债民企债发行人手续费或债券现券约定购回结算费暂免窗在表载 2026-12-31 后误恢复全额（费用层，不是可转债回售经手，也不是 101/118 经手延期）。`eq0_primary_demo` 建议 `invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`，短要点记 `eq0=invent_csdc_bond_exemption_resume_after_table_end_or_wrong_row`，单一主报，单挂写死，不要只写裸 `eq0=`。清单 #152=EQ。不预留 #153。不写下一字母。`claim_item_passed=False`。抬头按原件补冒号为「各市场参与主体：」。短要点「已穹尽」落入本页改为「已穷尽」。 |
