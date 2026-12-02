@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="zh-cmn-Hans">
+<head>
+    <meta charset="utf-8">
+<title>关于进一步减免相关费用的通知</title>
+<script>
+  if(location.protocol == 'https:'){
+    document.write('<link href="https://res.szse.cn/common/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />');
+  }else{
+    document.write('<link href="http://res.static.szse.cn/common/images/favicon.ico" rel="shortcut icon" type="image/x-icon" />');
+  }
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=0" />
+<meta http-equiv="cache-control" content="max-age=0">
+<meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+<meta http-equiv="expires" content="0">
+<meta http-equiv="expires" content="Web, 26 Feb 1997 08:21:57 GMT">
+<meta http-equiv="pragma" content="no-cache">
+<meta name="author" content="www.szse.cn">
+<meta name="description" content="深交所官网">
+<meta name="keywords" content="深交所,深交所官网,深圳证券交易所,交易所,交易所官网,深圳证券交易所官网">
+<meta name="renderer" content=webkit>
+<meta name="X-UA-Compatible" content="IE=edge">
+<meta name="google" value="notranslate"> 
+<meta name="format-detection" content="telephone=no">
+<meta name="format-detection" content="email=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="screen-orientation" content="portrait">
+<meta name="full-screen" content="yes">
+<meta name="browermode" content="application">
+<meta name="x5-orientation" content="portrait">
+<meta name="HandheldFriendly" content="true">
+<script type="text/javascript">
+	var u = navigator.userAgent;
+	var isAndroid = u.indexOf('Android') > -1 || u.indexOf('Adr') > -1;//android终端
+
+	function addElementMeta(name,  content) {
+		var head = document.getElementsByTagName('head')[0];
+		var meta = document.createElement('meta');
+
+		meta.setAttribute('name', name);
+		meta.setAttribute('content', content);
+		head.appendChild(meta);
+	}
+	if(isAndroid) {
+		addElementMeta('x5-fullscreen', 'true');
+		addElementMeta('x5-page-mode', 'app');
+	}
+</script> 
+    <script>
+  (function () {
+    var _versionDate = new Date().getTime();
+    if (location.protocol == 'https:') {
+      var _path = 'https://res.szse.cn';
+    } else {
+      var _path = 'http://res.static.szse.cn';
+    }
+    // _path = _path.replace(".static.", ".");
+    //var _path = 'http://res.szse.cn';
+    //document.write( " <script src='" + _path + "/common/js/first.js?random=" + _versionDate + "'> <\/script> ");
+    var _host = 'http://www.szse.cn';
+    if (location.protocol == 'https:') {
+      _host = 'https://www.szse.cn';
+    }
+
+
+    var backDomain = 'http://www.sse.org.cn'
+    var reg = /([a-zA-Z0-9][-a-zA-Z0-9]{0,62})((\.[a-zA-Z0-9][-a-zA-Z0-9]{0,62})+)\.?(:\d+)?/;
+    if (backDomain && window.location.host.match(reg)[2] === backDomain.match(reg)[2]) {
+      _host = 'http://www.sse.org.cn';
+      _path = 'http://res.static.sse.org.cn';
+      if (location.protocol == 'https:') {
+        _host = 'https://www.sse.org.cn';
+        _path = 'https://res.static.sse.org.cn';
+      }
+
+    }
+
+    _path = _path.replace(".static.", ".");
+
+    document.write(" <script src='" + _host + "/szsePath.js?random=" + _versionDate + "'> <\/script> "
+      + " <script src='" + _path + "/common/js/concatversion.js?random=" + _versionDate + "'> <\/script> ");
+  }());
+</script>
+
+<script>
+
+  function backDomainLinkSwitch(value, type) {
+    var _port = location.port ? (":" + location.port) : "";
+    var reg = /([a-zA-Z0-9][-a-zA-Z0-9]{0,62})((\.[a-zA-Z0-9][-a-zA-Z0-9]{0,62})+)\.?(:\d+)?/;
+    var urlRegx = /(.*)(http:|https:)(\/\/)(([a-zA-Z0-9][-a-zA-Z0-9]{0,62})((\.[a-zA-Z0-9][-a-zA-Z0-9]{0,62})+))\.?(:\d+)?(.*)/;
+
+    // html字符串替换
+    if (type == 'str') {
+      var strArr = value.split("=");
+      strArr = strArr.map(function (v) {
+        var host = reg.test(v) ? v.match(reg)[0] : null;
+        if (pathObj.szseHosts.indexOf(host) > -1) {
+          if (window.location.protocol == 'https:' && urlRegx.test(v)) {
+            v = v.replace(urlRegx, '$1https:$3$4' + _port + '$9');
+          };
+          if (pathObj.current_host === pathObj.back_host) {
+            v = v.replace(pathObj.main_host, pathObj.back_host);
+          }
+        }
+        return v
+      });
+      value = strArr.join("=");
+      return value;
+    }
+
+    // a标签地址替换
+    if (type === 'A') {
+      var eleA = document.querySelectorAll(value);
+      for (var i = 0; i < eleA.length; i++) {
+        var href = eleA[i].getAttribute("href");
+        var host = reg.test(href) ? href.match(reg)[0] : null;
+        if (href && pathObj.szseHosts.indexOf(host) > -1) {
+          if (window.location.protocol == 'https:') {
+            href = href.replace(urlRegx, '$1https:$3$4' + _port + '$9');
+          };
+          if (pathObj.current_host === pathObj.back_host) {
+            href = href.replace(pathObj.main_host, pathObj.back_host);
+          }
+          eleA[i].setAttribute('href', href);
+        }
+      }
+    }
+
+    // 单链接替换
+    if (type === "link") {
+      if (window.location.protocol == 'https:' && !!value) {
+        value = value.replace(urlRegx, '$1https:$3$4' + _port + '$9');
+      };
+      if (pathObj.current_host === pathObj.back_host) {
+        var host = reg.test(value) ? value.match(reg)[0] : null;
+        if (value && pathObj.szseHosts.indexOf(host) > -1) {
+          value = value.replace(pathObj.main_host, pathObj.back_host);
+        }
+      }
+      return value;
+    }
+
+    // 背景图地址更换
+    if (type === "background") {
+      var eleBg = document.querySelectorAll(value);
+      for (var i = 0; i < eleBg.length; i++) {
+        var href = eleBg[i].style.backgroundImage;
+        if (window.location.protocol == 'https:' && !!href) {
+          href = href.replace(urlRegx, '$1https:$3$4' + _port + '$9');
+        };
+        var host = reg.test(href) ? href.match(reg)[0] : null;
+        if (href && pathObj.szseHosts.indexOf(host) > -1) {
+          if (pathObj.current_host === pathObj.back_host) {
+            href = href.replace(pathObj.main_host, pathObj.back_host);
+          }
+          eleBg[i].style.backgroundImage = href;
+        }
+      }
+    }
+
+  }
+
+</script>
+
+<script>
+   if(document.cookie.indexOf('ft_language=1')>-1){
+    var style = document.createElement('style');
+    style.textContent='body{visibility:hidden;}';
+    document.head.appendChild(style);
+  }
+</script>
+<script>
+    addComCssFile()
+</script>
+<script>
+        changeVertion('/modules/report/css/report.css', 'css');
+        changeVertion('/modules/aboutus_column/introduction/css/journal.css', 'css');
+    </script>
+    <script>
+  changeVertion('/lib/validator/validator.min.css', 'css');
+  changeVertion('/common/plugins/css/index.min.css', 'css');
+  changeVertion('/common/css/form.css', 'css');
+  changeVertion('/common/css/articleDetailUtil.css','css');
+</script>
+</head>
+  <body class="article-body">
+    <script>
+  navMenuAJAX('/application/publicindex/header/index.html', '/application/publicindex/header/index.html', 'header', 'www');
+</script>
+<div class="g-locationnav">
+    <div class="banner-wrap">
+      <img src="http://res.static.szse.cn/common/images/legalrules-banner.jpg" />
+    </div>
+    <div class="g-container">
+      <div class="g-banner-txt">
+            <h2 class="hidden-xs">通知公告</h2>
+            <p>
+              <img src="http://res.static.szse.cn/common/icon/er-banneradr.png" />位置：<a href="../../" class="CurrChnlCls">信息披露</a>/<a href="../" class="CurrChnlCls">本所公告</a>/<a href="./" class="CurrChnlCls">通知公告</a>
+            </p>
+          </div>
+    </div>
+</div>
+  
+      <div class="g-container-wrap">
+            <div class="g-container">
+<!--startprint-->
+                <div class="news-detail-con g-conbox"> 
+                	<div class="des-header">
+                  <h2 class="title">关于进一步减免相关费用的通知</h2>
+                  		<script>
+                  			var curSubTitle ='';
+                  			if(curSubTitle != ''){
+                  				document.write('<h4 style="text-align: center;" class="sub-title"><i class=""></i><span class="">'+curSubTitle+'</span></h4>')
+                  			}                  		
+                  		</script>
+              <div class="time">时间：<span>2026-11-22</span></div>
+              <div class="des-switchsize">
+                字体：
+                <span class="bigger">大</span>
+                <span class="medium">中</span>
+                <span class="smaller">小</span>
+              </div>
+    					
+        	</div>
+    				 <div class="des-content" id="desContent">
+                       <p class="p" align="center" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-autospace: ideograph-numeric; mso-pagination: none; text-align: center; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">深证</span><span style="font-family: 宋体; font-size: 12pt;">会</span><span style="font-family: 宋体; font-size: 12pt;"><span face="宋体" style="font-family: 宋体;">〔</span><span face="宋体" style="font-family: 宋体;">2026〕</span></span><span style="font-family: 宋体; font-size: 12pt;">460</span><span style="font-family: 宋体; font-size: 12pt;">号</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">&nbsp;&nbsp;</span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">各市场参与人：</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">为</span><span style="font-family: 宋体; font-size: 12pt;">充分</span><span style="font-family: 宋体; font-size: 12pt;">发挥资本市场服务实体经济功能，</span><span style="font-family: 宋体; font-size: 12pt;">进一步</span><span style="font-family: 宋体; font-size: 12pt;">降低市场成本，增强市场发展活力，</span><span style="font-family: 宋体; font-size: 12pt;">经研究</span><span style="font-family: 宋体; font-size: 12pt;">，</span><span style="font-family: 宋体; font-size: 12pt;">本</span><span style="font-family: 宋体; font-size: 12pt;">所</span><span style="font-family: 宋体; font-size: 12pt;">决定</span><span style="font-family: 宋体; font-size: 12pt;">进一步减免相关费用。现将有关事项通知如下</span><span style="font-family: 宋体; font-size: 12pt;">:</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">1.</span><span style="font-family: 宋体; font-size: 12pt;"><span face="宋体" style="font-family: 宋体;">本所免收</span><span face="宋体" style="font-family: 宋体;">2026年</span></span><span style="font-family: 宋体; font-size: 12pt;">度</span><span style="font-family: 宋体; font-size: 12pt;">交易单元使用费。</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">2.本所在2026年度免收基础上</span><span style="font-family: 宋体; font-size: 12pt;">，</span><span style="font-family: 宋体; font-size: 12pt;"><span face="宋体" style="font-family: 宋体;">继续免收</span><span face="宋体" style="font-family: 宋体;">2027年度、2028年度</span></span><span style="font-family: 宋体; font-size: 12pt;">相关费用，包括</span><span style="font-family: 宋体; font-size: 12pt;">：深市上市公司及基金</span><span style="font-family: 宋体; font-size: 12pt;">的上市初费和上市年费</span><span style="font-family: 宋体; font-size: 12pt;">，</span><span style="font-family: 宋体; font-size: 12pt;">深市</span><span style="font-family: 宋体; font-size: 12pt;">基金、债券</span><span style="font-family: 宋体; font-size: 12pt;">（不含可转换公司债券）及资产支持证券</span><span style="font-family: 宋体; font-size: 12pt;">交易流量费</span><span style="font-family: 宋体; font-size: 12pt;">，</span><span style="font-family: 宋体; font-size: 12pt;">债券</span><span style="font-family: 宋体; font-size: 12pt;">（不含可转换公司债券）及资产支持证券</span><span style="font-family: 宋体; font-size: 12pt;">交易</span><span style="font-family: 宋体; font-size: 12pt;">经手费。</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">3.</span><span style="font-family: 宋体; font-size: 12pt;">本所指导下属深圳证券信息有限公司</span><span style="font-family: 宋体; font-size: 12pt;">免收</span><span style="font-family: 宋体; font-size: 12pt;">202</span><span style="font-family: 宋体; font-size: 12pt;">6</span><span style="font-family: 宋体; font-size: 12pt;">年</span><span style="font-family: 宋体; font-size: 12pt;">度至</span><span style="font-family: 宋体; font-size: 12pt;">2028年度</span><span style="font-family: 宋体; font-size: 12pt;">网络投票服务费。</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">4</span><span style="font-family: 宋体; font-size: 12pt;">．本所指导下属深圳证券通信有限公司减免交易通信服务费</span><span style="font-family: 宋体; font-size: 12pt;">、</span><span style="font-family: 宋体; font-size: 12pt;">下调数据中心收费标准</span><span style="font-family: 宋体; font-size: 12pt;">等</span><span style="font-family: 宋体; font-size: 12pt;"><span face="宋体" style="font-family: 宋体;">。减免详情见深圳证券通信有限公司官网（</span><span face="宋体" style="font-family: 宋体;">www.sscc.com）。</span></span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">特此通知。</span><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">&nbsp;</span></p>
+<p class="p" align="justify" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: justify; text-justify: inter-ideograph; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">&nbsp;</span></p>
+<p class="p" align="right" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: right; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;">深圳证券交易所</span></p>
+<p class="p" align="right" style="margin-top: 0.0000pt; margin-bottom: 0.0000pt; text-indent: 23.6000pt; mso-char-indent-count: 2.0000; text-autospace: ideograph-numeric; mso-pagination: none; text-align: right; line-height: 200%;"><span style="font-family: 宋体; font-size: 12pt;"><o:p></o:p></span><span style="font-family: 宋体; font-size: 12pt;">202</span><span style="font-family: 宋体; font-size: 12pt;">6</span><span style="font-family: 宋体; font-size: 12pt;">年</span><span style="font-family: 宋体; font-size: 12pt;">11</span><span style="font-family: 宋体; font-size: 12pt;">月</span><span style="font-family: 宋体; font-size: 12pt;">22</span><span style="font-family: 宋体; font-size: 12pt;">日</span></p>
+                    </div>
+                    <script>
+                        var oldCon = document.getElementById("desContent").innerHTML;
+                        oldCon = oldCon.replace(/(o:p)|(u:p)/gi,'span');
+                        oldCon = oldCon.replace(/&lt;!--\[endif\]--&gt;/g,"");
+                        document.getElementById("desContent").innerHTML = oldCon;
+                    </script>
+<!--endprint-->
+    				<div class="des-footer">
+    					<div class="article-page display-none">
+                   
+    						
+    					</div>
+    					<div class="article-btn">
+    						<a href="javascript:void(0);" class="btn btn-gray art-print">打印</a>
+        						<a href="javascript:void(0);" target="_blank" class="btn btn-gray ml10 art-collect">收藏</a>
+        						<a href="javascript:void(0);" class="btn btn-gray ml10 art-close">关闭</a>
+    					</div>
+    				</div>  
+				</div>
+     
+            </div>
+      </div>
+
+    <script>
+  changeVertion('/common/js/toggleBig5.js', 'js');
+  navMenuAJAX('/application/publicindex/footer/index.html','/application/publicindex/footer/index.html', 'footer','www');
+  addComJsFile();
+</script>
+    <script>
+  (function () {
+    var _versionDate = new Date().getTime();
+
+    var _host = 'http://www.szse.cn';
+    if (location.protocol == 'https:') {
+      _host = 'https://www.szse.cn';
+    }
+
+    var backDomain = 'http://www.sse.org.cn'
+    var reg = /([a-zA-Z0-9][-a-zA-Z0-9]{0,62})((\.[a-zA-Z0-9][-a-zA-Z0-9]{0,62})+)\.?(:\d+)?/;
+    if (backDomain && window.location.host.match(reg)[2] === backDomain.match(reg)[2]) {
+      _host = 'http://www.sse.org.cn';
+      if (location.protocol == 'https:') {
+        _host = 'https://www.sse.org.cn';
+      }
+
+    }
+    document.write(" <script src='" + _host + "/dynamicmodule/index/sysconfig.js?random=" + _versionDate + "'> <\/script> ");
+
+  }());
+</script>
+    <script>
+    	var articleDetail = {
+    		docTitle:'关于进一步减免相关费用的通知',
+    		subDocTitle:'',
+    		docAbstract:'',
+                articleId:'623989',
+		channelCode:'general_news',
+    channelId : '212'
+    	}
+    </script>
+    <script>
+    	changeVertion('/common/js/articleDetail.js','js');
+    </script>
+    <script>
+  changeVertion('/lib/validator/jquery.validate.js', 'js');
+  changeVertion('/common/js/jquery.validate_extend.js', 'js');
+  changeVertion('/lib/webuploader-0.1.5/webuploader.js', 'js');
+  changeVertion('/common/plugins/index.min.js', 'js');
+  changeVertion('/common/js/articleDetailUtil.js','js');
+</script>
+  </body>
+</html>
+
+
+
