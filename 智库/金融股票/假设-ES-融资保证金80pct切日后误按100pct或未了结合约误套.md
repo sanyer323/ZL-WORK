@@ -100,15 +100,15 @@
 # params.fin_margin_20261130_over_policy
 #   写死（不另造英文键值；短要点 L40 原文，不改字）：
 #   禁止 2026-11-30 及以后的新开融资仍按 100% 主报；禁止把 80% 往回铺到 2026-01-19 至 2026-11-29 新开窗；禁止把 80% 铺到融券；禁止把「会员可以下调」写成已全部下调或已全部保留；禁止把 2026-01 那次「仍按原规定」套到本次；禁止套用「收市后」日频近似；禁止沪深合成一句；禁止发明比 80% 更松的档或券商加码数字；缺交易所、开仓日或合约了结状态则 skip。
-# params.margin_slice_pre_20261130_handoff  建议 z_page
-# params.short_margin_handoff               建议 z_page
-# params.collateral_haircut_handoff         建议 bg_page
-# params.credit_line_handoff                建议 bh_page
-# params.fin_interest_handoff               建议 bo_page
-# params.fin_target_list_handoff            建议 ba_page
-# params.csdc_bond_exemption_handoff        建议 eq_page
-# params.exchange_bond_handling_exemption_handoff 建议 er_page
-# params.bse_margin_leg_handoff             建议 unopened
+# params.margin_slice_pre_20261130_handoff  写死 z_page
+# params.short_margin_handoff               写死 z_page
+# params.collateral_haircut_handoff         写死 bg_page
+# params.credit_line_handoff                写死 bh_page
+# params.fin_interest_handoff               写死 bo_page
+# params.fin_target_list_handoff            写死 ba_page
+# params.csdc_bond_exemption_handoff        写死 eq_page
+# params.exchange_bond_handling_exemption_handoff 写死 er_page
+# params.bse_margin_leg_handoff             写死 unopened
 # params.merge_with_Z                     写死 False
 # params.merge_with_K                     写死 False
 # params.merge_with_BA                    写死 False
