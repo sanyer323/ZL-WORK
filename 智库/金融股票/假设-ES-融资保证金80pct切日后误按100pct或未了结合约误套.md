@@ -87,6 +87,11 @@
 # 【消歧】fail=skip；页内字段名 fail_policy=skip
 # params.Y2                               占位 0.015（本轮不冻，尚未冻）
 # params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；数值同 EL/EM 已写死冻结之值（0.02/0.01/0.05/0.015），本页仍未冻；禁 holdout 反调；禁当成保证金比例）
+# params.Y 映射（ES；与 Y2 同批）：|ΔNotional|、|ΔMargin|，ES0 相对 ES2，样本=开仓日 ≥ 2026-11-30 的沪深新开融资合约，沪深分列；2026-11-29 及以前主报不比
+# params.Y2 映射（ES）：|Δ(ES1−ES2)|，诊断专项，不升格主报；只计 ES1 形态（i）（ii）；形态（iii）在 ES2 为 skip 的合约不计；形态（iv）按字段报错、不进金额
+# params.G 映射（ES）：不适用（与 Y/Y2 重叠）；键值保留 0.01，禁 null
+# params.min_sample_unit                 new_fin_contracts_ge_20261130（开仓日 ≥ 2026-11-30 的新开融资合约数，沪、深分列各计）
+# params.min_sample_n                    待 Raymond 拍板（禁 null；禁自造）
 # params.fill                            写死 next_open（唯一值；与假设-Z params.fill_time=next_open 同值、本页不改成交腿；不另加 fill_time 第二个键）
 # params.asof_check_date                  写死 2026-12-03（核对日≠切日；本轮核对日；不是切日）
 # params.fail_policy                      写死 skip（短要点记 fail=skip）
@@ -164,6 +169,7 @@
 ### 2.4 oos_split（四日期与最小样本数未写死；不发明数字；禁 holdout 反调）
 
 四日期与最小样本数在拉数前写死（禁 holdout 反调 `es0_primary_demo` / `params.Y`·G·N·Y2 / 保证金比例开关 / 桶 / 是否把切日后仍按 100%、往回铺、铺到融券、未了结写成确定行为或沪深合成句倒灌进第二主键）。短要点未给四个具体日期，也未给最小样本数，本页不发明数字。各字段条件（交易所、开仓日、合约了结状态、标的名单 PIT、可用保证金与融资买入名义、展期标记，以及来源字段与可用性）均未核、未补齐。oos 四日期与最小样本数、各字段条件未补齐、未写死之前，不得建实验目录、不得开工回测。本页不开跑。预检稿已落 `experiments/backtest/A_limit_up_fill/risk_notes/预检-假设ES-20261203.md`（SHA256=`e0907640f2f08c4eb5831b5a4f5acc61c7c0dbfae0edbd1532ecddfeea068842`）。不建实验目录，复检稿已落 `experiments/backtest/A_limit_up_fill/risk_notes/复检-假设ES-20261203.md`（SHA256=`f3af43ac53b9f35828079a56ee765a0c97a684f2ab849d405f82fe3ffb787efc`），不改其他 risk_notes。禁 null。三条已冻。
+最小样本数冻结位：`params.min_sample_unit` / `params.min_sample_n`（见 §2.1 注释块）；四日期键 `params.oos_split.is_start / is_end / holdout_start / holdout_end` 与 `min_sample_n` 均待 Raymond 拍板。
 
 ---
 
@@ -176,6 +182,11 @@
 ### 3.2 失败（假设不成立 / 设计失效）
 
 样本内满足主报条件的 2026-11-30 及以后新开融资合约中，天真组与诚实组的保证金占用、可开仓名义与杠杆贡献之差都在标定噪声带内，且误套形态在现有编码中不存在，则本假设在该样本下不成立。样本内若没有 2026-11-30 及以后的融资开仓，本假设不可检验，只能暂缓，不得写成成立。若此后另有官方通知改写比例或切日，以新通知为准，本页相应窗口作废。主差被假设-Z 已冻切片、K/BA 标的名单、BG 折算率、BH/BW 授信、BE/BK 集中度、BO/BS/BX 利息或 EQ/ER 费用层解释；或 `es0_primary_demo` 与 `z0_primary_demo=flat_one_times`、EQ/ER 费用键或 BO/BS/BX 利息键双挂；或 ES1 升格并列主报；或标纸面齐；或样本为空或不足时记成假设成立或不成立。均算设计失效。样本为空或不足时只记「不足」或「暂缓」，不得记为假设不成立，也不得记为已过，也不得记为成立。
+
+分母口径（判据用）：ES 属保证金类。各组保证金占用与可开仓名义之差取 Δ = (X_ESi − X_ES2) / X_ES2，X_ES2 为 ES2 同期值；X_ES2 为 0 或缺失时该期记「不足」，不得置 0、不得编造。ΔFail 取跳过率之差。不得用组合净值作分母（保证金占用差会被组合规模稀释）。
+
+params.G（ES）不适用（与 Y/Y2 重叠）：前桶（2026-01-19～2026-11-29 新开窗）即 Y2 形态（i），后桶（开仓日 ≥ 2026-11-30 新开融资）即 Y；键值保留 0.01，禁 null。冻结提案中 ES 的 G 两桶建议由本句取代。
+
 
 ---
 
