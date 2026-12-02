@@ -303,3 +303,5 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 - **社区帖通知 ≠ 成片上传通知**：帖走 Create post / Posts 页，铃是 3 天 1 条，不是 License 那格、也不是成片 24 小时 3 条。不要拿帖去铃未列出培训片。细则在 `智库/视频制作/`
 ## 仿真视频成片（2026-11-29）
 - **品牌内容披露 ≠ AI use**：SHOW MORE 的付费推广（有对价才勾）和 Attributes 的 AI use 是两格。工业讲解点到 Fisher / SAMSON / NAMUR 不要勾付费推广；机理仿真 + 系统旁白 AI use 仍选 No（10-07）。细则在 `智库/视频制作/`
+## 仿真视频成片（2026-12-02）
+- **社区帖定时 ≠ 成片 Schedule**：Schedule Post 在 Create post 页，发的是帖，不会改片子可见性；成片 Schedule 才是私密→公开（10-28）。定时帖在 Studio Content → Posts → Scheduled，不在 Videos。不要用帖 24 小时过期当片子变私密。细则在 `智库/视频制作/`
