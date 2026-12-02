@@ -86,7 +86,7 @@
 # 【消歧】预检裁定一：沿用假设-Z 已冻成交时点，不改成交腿
 # 【消歧】fail=skip；页内字段名 fail_policy=skip
 # params.Y2                               占位 0.015（本轮不冻，尚未冻）
-# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；沿用 EL/EM 占位；禁 holdout 反调；禁当成保证金比例）
+# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；数值同 EL/EM 已写死冻结之值（0.02/0.01/0.05/0.015），本页仍未冻；禁 holdout 反调；禁当成保证金比例）
 # params.fill                            写死 next_open（唯一值；与假设-Z params.fill_time=next_open 同值、本页不改成交腿；不另加 fill_time 第二个键）
 # params.asof_check_date                  写死 2026-12-03（核对日≠切日；本轮核对日；不是切日）
 # params.fail_policy                      写死 skip（短要点记 fail=skip）
