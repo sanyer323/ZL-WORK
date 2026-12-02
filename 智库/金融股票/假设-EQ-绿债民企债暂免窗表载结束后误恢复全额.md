@@ -81,7 +81,7 @@
 # 【消歧】fill=不适用（发行人手续费与结算费，无股票成交腿）；不要写成 next_open
 # 【消歧】fail=skip；页内字段名 fail_policy=skip
 # params.Y2                               占位 0.015（本轮不冻，尚未冻）
-# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；沿用 EL/EM/EP 占位；禁 holdout 反调）
+# params.Y / G / N / Y2                   占位 0.02/0.01/0.05/0.015（相对门槛；**本轮不冻，尚未冻**；数值同 EL/EM/EP 已写死冻结之值（0.02/0.01/0.05/0.015），本页仍未冻；禁 holdout 反调）
 # params.fill                            写死 不适用（无股票成交腿）
 # params.asof_check_date                  写死 2026-12-01（核对日≠切日；本轮核对日；不是切日）
 # params.fail_policy                      写死 skip（短要点记 fail=skip）
