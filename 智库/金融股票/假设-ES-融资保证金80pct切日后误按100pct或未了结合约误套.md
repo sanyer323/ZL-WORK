@@ -263,6 +263,7 @@ params.G（ES）不适用（与 Y/Y2 重叠）：前桶（2026-01-19～2026-11-2
 - 深交所收费页 https://www.szse.cn/marketServices/deal/payFees/ ：2026-12-03 02:00:36 Asia/Shanghai，HTTPS 200，113860B，SHA256=`cfc2c7aa33d063f74f27b7942997d659afd264995806aae367f97b0c22ff7370`，与 ER 轮字节一致，未见深市可转债回售另档。
 - 深交所《深圳证券交易所收费管理办法》PDF https://docs.static.szse.cn/www/marketServices/deal/payFees/W020261127642433232879.pdf ：2026-12-03 02:01:01 Asia/Shanghai，HTTPS 200，93159B，双算 SHA256=`1e6c2c42be9a2420d110f35d46fa5f42df8ba4903967ab035dcfde8e0f12c0d2`，2 页，已读正文。只有收费管理原则（第二条交易经手费等定义、第六条可在一定期限内减收免收、第十二条废止深证综〔2020〕5 号），无费率、无续窗日期，不是硬坑。同一 PDF 的 http 地址 02:00:32 返回 HTTP 500、0 字节，不以失败页代替。修订说明 PDF 只在检索中定位，本轮未打开。
 - 深证会〔2026〕460 号：深交所域名下专文 HTML/PDF 本轮仍未找到直链；检索到的转载文句（第二条「债券（不含可转换公司债券）及资产支持证券交易经手费」续免 2027、2028 年度）只用于定位，未作依据。即便取得原文，按转载所见也只是复述 ER 已写的深市「不含可转债」续窗，不算新硬坑。
+- 附注（取证后；不改上句）：深证会〔2026〕460 号深交所域名原文已取（SHA256 953356b035f24ddd681b2abb689505d8da993b0f949771f842f342d15e45ebb8；原字节在 `risk_notes/取证-20261203/`）。它属费用层，归 ER，本页不引用、不升格；本页 L287、L310 所称「未读到」「仍是 ER 的不足项」指取证前状态，精确日仍无。
 - 上交所收费栏目 https://www.sse.com.cn/services/tradingservice/charge/ssecharge/ ：2026-12-03 02:00:41 Asia/Shanghai，HTTPS 200，42451B，SHA256=`6f8e649231b5fe44642a6f1c07964f45a934caf1998164d5f729db636114bf56`，与 ER 轮字节一致。
 - 中国结算资讯中心 https://www.chinaclear.cn/zdjs/zxzx/center.shtml ：2026-12-03 02:00:40 Asia/Shanghai，HTTPS 200，30563B，SHA256=`e7a10183bf46e965ad8a6d9191679df8fc6428630b7eb19af3177ea9b7892611`，与 ER 轮字节一致，未见新于 2026-11-22 的费用专文。
 
