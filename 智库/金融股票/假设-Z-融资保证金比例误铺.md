@@ -96,7 +96,7 @@ def pit_fin_margin_pct(open_date, is_new_open, legacy_open_date=None):
     # 新开：按开仓日已生效档
     if is_new_open:
         if open_date >= "2026-11-30":
-            return None  # handoff=es_page；本页不返回数值
+            return None  # handoff=es_page；本页不返回数值；出处 上证发〔2026〕108号、深证上〔2026〕1541号，自 2026-11-30 起施行
         if open_date >= fin_margin_cut_20260119:
             return fin_margin_pct_post  # 开仓日 2026-01-19 至 2026-11-29
         if open_date > fin_margin_cut_20230908 or (
@@ -113,6 +113,8 @@ def pit_fin_margin_pct(open_date, is_new_open, legacy_open_date=None):
             if legacy_open_date > fin_margin_cut_20230908:
                 return fin_margin_pct_mid
             return None
+    if open_date >= "2026-11-30":
+        return None  # ES skip 腿：2026-01-19 至 2026-11-29 开仓、2026-11-30 及以后仍未了结；handoff=es_page；出处 上证发〔2026〕108号、深证上〔2026〕1541号，自 2026-11-30 起施行
     return fin_margin_pct_post
 
 def pit_short_margin_pct(open_date, is_pe_fund=False):
@@ -158,7 +160,7 @@ def max_notional(equity, margin_pct):
 |----|------------|------|
 | Z0 天真-无约束/1 倍 | 占用≈0 或「不写保证金」 | 「全样本 1 倍杠杆/现金满仓当融资」 |
 | Z1 泄露-现行档铺满 | 融资 100%；融券 100%（私募 120%） | 用核对日现行档回放历史 |
-| Z2 PIT 诚实 | 融资 80% 窗 / 100% 窗按切日；融券 2024-07-22 起 100%/私募 120%；切日前 skip 或窗外 | 交易所下限最宽；券商加码不发明更松 |
+| Z2 PIT 诚实 | 融资 80% 窗 / 100% 窗（2026-01-19 至 2026-11-29）按切日；≥2026-11-30 新开及 01-19 后开立、11-30 后未了结 handoff=es_page；融券 2024-07-22 起 100%/私募 120%；切日前 skip 或窗外 | 交易所下限最宽；券商加码不发明更松 |
 
 同一信号、同一 T+1、同一股票宇宙。本页**主测保证金比例/可开名义/占用差**，不主测名单可空（见 K）、不主测市价（见 L）、不主测板上撮合（见 A）。**`params.fill_time=next_open` 写死**。空头腿默认叠加 **K2 诚实名单** 为输入，**`merge_with_K_shortable_list=False`**（不重开名单实验）。
 
@@ -304,7 +306,7 @@ params.diff_buckets = [
 
 **输入期望**
 
-- 配置块（写死项加粗）：`hypothesis_id=Z`（**实验字母**），`groups=[Z0,Z1,Z2]`，**`fail_policy=skip`（默认写死）**，**`params.asof_check_date=2026-10-16`**，**`params.fill_time=next_open`（写死）**，**`params.margin_channel_start=2010-03-31`**，**`params.fin_margin_cut_20230908=2023-09-08`**，**`params.fin_margin_cut_20260119=2026-01-19`**，**`params.fin_margin_pct_mid=0.80`**，**`params.fin_margin_pct_post=1.00`**，**`params.fin_legacy_keep_pre_cut=True`**，**`params.short_margin_cut_20240722=2024-07-22`**，**`params.short_margin_pct_post=1.00`**，**`params.short_margin_pct_pe_post=1.20`**，**`params.broker_may_tighten=True`**，**`params.apply_fin_rules_to_short=False`**，**`params.apply_short_rules_to_fin=False`**，**`params.merge_with_K_shortable_list=False`**，**`params.merge_with_L_mkt=False`**，**`params.merge_with_S_T_U_V_fee=False`**，**`params.merge_with_A_fill=False`**，**`params.merge_with_Q_cb=False`**，**`params.list_overlay=k2_honest_or_long_only`**，**`params.missing_margin_leg_policy=skip`**，**`params.redline_v0_exempt_scope=position_industry_dd_only`**，**`params.diff_buckets=[...]`（§4.1 写死默认；拉数前冻结）**，**`params.Y=0.02` / `G=0.01` / `N=0.05` / `Y2=0.015`（写死冻结；禁 holdout 标定；禁 null；params.Y≠实验字母 Z）**，**`params.z0_primary_demo=flat_one_times`（写死；禁与 asof_leak_flat_100 双挂）**，**`params.pre_20240722_short_window=skip_or_out_of_scope`（写死冻结）**，**`params.fin_dayfreq_20230908_rule=next_day_mid80`（写死冻结）**，`universe_rule`，**`params.date_start=2023-01-01` / `params.date_end=2026-09-30`（写死）**，**`oos_split.{is_start=2023-01-01,is_end=2024-12-31,holdout_start=2025-01-01,holdout_end=2026-09-30}`（写死四日期；禁 holdout 反调）**，`redline_v0_exempt=true`（仅本机制实验；§4.3），`overlay_K=off`，`overlay_L=off`，`overlay_A=off`。  
+- 配置块（写死项加粗）：`hypothesis_id=Z`（**实验字母**），`groups=[Z0,Z1,Z2]`，**`fail_policy=skip`（默认写死）**，**`params.asof_check_date=2026-10-16`**，**`params.fill_time=next_open`（写死）**，**`params.margin_channel_start=2010-03-31`**，**`params.fin_margin_cut_20230908=2023-09-08`**，**`params.fin_margin_cut_20260119=2026-01-19`**，**`params.fin_margin_pct_mid=0.80`**，**`params.fin_margin_pct_post=1.00`**，**`params.fin_legacy_keep_pre_cut=True`**，**`params.short_margin_cut_20240722=2024-07-22`**，**`params.short_margin_pct_post=1.00`**，**`params.short_margin_pct_pe_post=1.20`**，**`params.broker_may_tighten=True`**，**`params.apply_fin_rules_to_short=False`**，**`params.apply_short_rules_to_fin=False`**，**`params.merge_with_K_shortable_list=False`**，**`params.merge_with_L_mkt=False`**，**`params.merge_with_S_T_U_V_fee=False`**，**`params.merge_with_A_fill=False`**，**`params.merge_with_Q_cb=False`**，**`params.list_overlay=k2_honest_or_long_only`**，**`params.missing_margin_leg_policy=skip`**，**`params.redline_v0_exempt_scope=position_industry_dd_only`**，**`params.diff_buckets=[...]`（§4.1 写死默认；拉数前冻结）**，**`params.Y=0.02` / `G=0.01` / `N=0.05` / `Y2=0.015`（写死冻结；禁 holdout 标定；禁 null；params.Y≠实验字母 Z）**，**`params.z0_primary_demo=flat_one_times`（写死；禁与 asof_leak_flat_100 双挂）**，**`params.pre_20240722_short_window=skip_or_out_of_scope`（写死冻结）**，**`params.fin_dayfreq_20230908_rule=next_day_mid80`（写死冻结）**，`universe_rule`，**`params.date_start=2023-01-01` / `params.date_end=2026-09-30`（写死）**，**`oos_split.{is_start=2023-01-01,is_end=2024-12-31,holdout_start=2025-01-01,holdout_end=2026-09-30}`（写死四日期；禁 holdout 反调）**，`redline_v0_exempt=true`（仅本机制实验；§4.3），`overlay_K=off`，`overlay_L=off`，`overlay_A=off`。函数 `pit_fin_margin_pct` 内联终点 `"2026-11-30"`（新开分支与未了结回退前各一处，出处 上证发〔2026〕108号、深证上〔2026〕1541号；不是参数键），见本页变更表 2026-12-03 两行。  
 - 字段：见 §6。  
 
 **输出期望（结论栏仍空，由回测岗填）**
@@ -341,7 +343,8 @@ params.diff_buckets = [
 
 - 2026-11-02：新建标准件（总管线：并行写下一纸面 Z；Y 预检补丁由他人负责；清单止于 Y → 自开跑前检查第 15 条保证金半句 + `事实与坑` 保证金切片 + K「杠杆可另案」选题，**与 A–Y 不撞主结论**；近邻 K=名单、L=市价，本页主测保证金比例误铺；**实验字母 Z ≠ params.Y**；机制类预埋 fail_policy/oos/红线豁免/params 键；**不抢实验 A**；**不派回测**；**本页不开回测**；**不催 8765**；**不改 Y/X/W/A 正文**）。
 - 2026-11-02（风控补丁）：按 `experiments/backtest/A_limit_up_fill/risk_notes/预检-假设Z-20261102.md` 有条件通过补四条——① `params.Y=0.02` / `G=0.01` / `N=0.05` / `Y2=0.015` 写入具体数并冻结（预检禁 holdout 标定且建议 0.02/0.01/0.05/0.015；**params.Y≠实验字母 Z**；禁 null）；② `params.z0_primary_demo=flat_one_times`（主报全样本 1 倍/零占用；禁与 asof_leak_flat_100 双挂争主表）；③ `params.pre_20240722_short_window=skip_or_out_of_scope`（切日前融券窗；禁静默用旧 50% 标 Z2）；④ `params.fin_dayfreq_20230908_rule=next_day_mid80`（日频把 2023-09-08 收市后近似到次日起 80%）。**不抢实验 A**；**Z 不开回测**；未动 Y/X/A。
-- 2026-12-03（硬坑补丁）：不是重开 Z。融资 100% 切片加终点 2026-11-29；开仓日 ≥2026-11-30 的新开融资 handoff=es_page，本页不返回数值。依据上证发〔2026〕108 号 SHA256=`6e58d486df480f1db540e4688b855cb4f948bc23f6673bf0bd0a45f60046072a`、深证上〔2026〕1541 号 SHA256=`d00289ad35beddd000fe668d470b9c7bd0ff0eedb571dd5f6bd5d2e05f583a45`。待风控预检。
+- 2026-12-03（硬坑补丁）：不是重开 Z。融资 100% 切片加终点 2026-11-29；开仓日 ≥2026-11-30 的新开融资 handoff=es_page，本页不返回数值。依据上证发〔2026〕108 号 SHA256=`6e58d486df480f1db540e4688b855cb4f948bc23f6673bf0bd0a45f60046072a`、深证上〔2026〕1541 号 SHA256=`d00289ad35beddd000fe668d470b9c7bd0ff0eedb571dd5f6bd5d2e05f583a45`。风控预检有条件通过，见 `experiments/backtest/A_limit_up_fill/risk_notes/预检-假设Z终点补丁-20261203.md`（SHA256=`0aece559df23a18b3d508876af5002a167568cbabd0cc8ff6f6c22eb3d7601eb`），条件由下一行补丁落实。
+- 2026-12-03（终点补丁第二轮）：按上述预检条件 1–7 落实：未了结回退前加 ≥2026-11-30 返回 None（ES skip 腿），2026-01-19 前开立未了结仍按 0.80 归 Z；注释补 108号/1541号出处；配置块说明内联常量；Z2 描述补终点；清单 #15/#30、《事实与坑》融资条、ES 页过期句同轮更新。未新增参数键，未改冻结键值。待风控复检。
 
 ### 增量补丁段 · 2026-11-02（风控四条冻结）
 
