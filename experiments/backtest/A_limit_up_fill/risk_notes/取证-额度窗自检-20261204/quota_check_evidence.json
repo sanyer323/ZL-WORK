@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-12-04T12:39:12+08:00",
+  "jqdatasdk_version": "1.9.8",
+  "AUTH_OK": true,
+  "query_count": {
+    "total": 1000000,
+    "spare": 1000000
+  },
+  "probe_outside_window": {
+    "ok": false,
+    "code": "000001.XSHE",
+    "start": "2024-08-01",
+    "end": "2024-08-01",
+    "error_type": "Exception",
+    "error": "您的账号权限仅能获取2025-08-26至2026-09-02的数据，请调整时间参数后重试。如需更长时间的数据范围，可联系聚宽JQData运营人员咨询采购"
+  },
+  "probe_inside_window": {
+    "ok": true,
+    "code": "000001.XSHE",
+    "start": "2026-07-28",
+    "end": "2026-07-28",
+    "rows": 1
+  },
+  "permission_window_hint": "您的账号权限仅能获取2025-08-26至2026-09-02的数据，请调整时间参数后重试。如需更长时间的数据范围，可联系聚宽JQData运营人员咨询采购"
+}
