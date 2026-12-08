@@ -215,6 +215,10 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 - **温度 trim ≠ 电流 trim**：温度 trim 是换能器电路温度传感器的参考，不是 4/20 mA，也不是行程/压电。测的不是阀介质。2 OUT OF LIMITS 先看壳体 −40～85 °C / 温度传感器。磁棒树没有这项。
 - **K1 压力 trim / 气压报警 ≠ 霍尔 ≠ FYCAL**：K1 才有气源/OUT1/OUT2 数字气压；压力 trim 和供气越限 HART 报警走这路。壳体压力表只是参考。FYCAL 名字里的 Pressure Transducer 是压电底座，不是 K1。
 - 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
+## HART / 台架默认（2026-12-08）
+- **菜单 security position ≠ 断电气口 OUT1/OUT2**：Device Configuration 组名里有 security position，FY301ME 没有步骤。断 4–20 mA 仍是 OUT1→0、OUT2→气源。不要抄别家 freeze / 全开 / 全关。
+- **本地 DISPLAY 双显 ≠ Monitoring 20 项**：LCD 最多两套（PV%/PV mm/SP%/SP mm），隔 2 秒。手操器 Monitoring 才同时看最多 4 个、一共约 20 项。磁棒 DISPLAY 改的是屏上轮换。
+- 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
 ## 选型分层（2026-10-10）
 
 - 调节阀阀座例行泄漏（GB/T 17213.4 / IEC 60534-4）≠ 切断阀压力试验（GB/T 13927-2022 / GB/T 26480-2011 / API 598）≠ 填料逸散（型式 40079 / 出厂 26481）≠ 防火型式试验（国标 26479-2011 仍采 ISO 10497:2010）

@@ -142,6 +142,7 @@ AI 在**打开的对话里**不会 24 小时自己上网；要持续养，用 **
 - 周二（2026-11-24）：节流孔清洗/压电窗已有则优先补 **电流 trim 4/20 mA ≠ Auto Setup ≠ FYCAL** 或 **霍尔 65000=读不到 ≠ 压电 30–70 V**，不重抄 Restriction Cleaning / 30–70 V 分档
 - 周二（2026-12-01）：电流 trim/霍尔65000已有则优先补 **温度 trim ≠ 电流 trim** 或 **K1 压力 trim / 气压报警 ≠ 霍尔**，不重抄 4/20 mA trim / 65000 / FYCAL
 - 周二（2026-12-08）：温度 trim/K1 已有则优先补 **菜单 security position ≠ 断电气口 OUT1/OUT2** 或 **本地 DISPLAY 双显 ≠ Monitoring 20 项**，不重抄温度 trim / 压力 trim / 65000
+- 周二（2026-12-15）：security position/DISPLAY 已有则优先补 **手操器组态不中断定位 ≠ 本地磁棒会 DEVICE BUSY** 或 **Password 三层 ≠ W2**（缺逐步则 skip），不重抄 OUT1/OUT2 / 双显四档 / 20 项
 - 本机安装 Obsidian：见 `智库/本机安装说明.md`
 
 主人日常**不必**再说「今天养××」；只有想加餐某个主题时再说一声即可。
