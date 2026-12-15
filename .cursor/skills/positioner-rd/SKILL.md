@@ -223,6 +223,10 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 - **菜单 security position ≠ 断电气口 OUT1/OUT2**：Device Configuration 组名里有 security position，FY301ME 没有步骤。断 4–20 mA 仍是 OUT1→0、OUT2→气源。不要抄别家 freeze / 全开 / 全关。
 - **本地 DISPLAY 双显 ≠ Monitoring 20 项**：LCD 最多两套（PV%/PV mm/SP%/SP mm），隔 2 秒。手操器 Monitoring 才同时看最多 4 个、一共约 20 项。磁棒 DISPLAY 改的是屏上轮换。
 - 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
+## HART / 台架默认（2026-12-15）
+- **手操器组态不中断定位 ≠ 本地磁棒会 DEVICE BUSY**：HART 手操器叠在 4–20 mA 上读写，不打断阀定位。磁棒进 Z 打断的是 LCD 值班画面；手操器顶行 DEVICE BUSY 例=正在做本地调节。LINE BUSY 才是线上还有别的主设备。不要把「不中断」套到 Auto Setup。
+- **Password 三层 ≠ W2**：引言 / 维护组只有广告句，没有三档怎么设 → skip，禁止发明口令或命令号。写保护仍是主板 W2 DOWN。不要抄 FY400 的 W1/W2 对调表。
+- 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
 ## 选型分层（2026-10-10）
 
 - 调节阀阀座例行泄漏（GB/T 17213.4 / IEC 60534-4）≠ 切断阀压力试验（GB/T 13927-2022 / GB/T 26480-2011 / API 598）≠ 填料逸散（型式 40079 / 出厂 26481）≠ 防火型式试验（国标 26479-2011 仍采 ISO 10497:2010）
