@@ -156,6 +156,7 @@ AI 在**打开的对话里**不会 24 小时自己上网；要持续养，用 **
 - 周二（2026-12-08）：温度 trim/K1 已有则优先补 **菜单 security position ≠ 断电气口 OUT1/OUT2** 或 **本地 DISPLAY 双显 ≠ Monitoring 20 项**，不重抄温度 trim / 压力 trim / 65000
 - 周二（2026-12-15）：security position/DISPLAY 已有则优先补 **手操器组态不中断定位 ≠ 本地磁棒会 DEVICE BUSY** 或 **Password 三层 ≠ W2**（缺逐步则 skip），不重抄 OUT1/OUT2 / 双显四档 / 20 项
 - 周二（2026-12-22）：DEVICE BUSY/Password 已有则优先补 **CMD NOT IMPLEMENTED ≠ NO RESPONSE** 或 **HART 双主 primary/secondary ≠ 多点 MD**（缺逐步则 skip），不重抄 Password / DEVICE BUSY / W2 针脚
+- 周二（2026-12-29）：CMD NOT IMPLEMENTED/双主已有则优先补 **PARITY/FRAMING ≠ NO RESPONSE** 或 **Burst 突发 ≠ 请求-应答**（缺逐步则 skip），不重抄 3.XX / 双主 / MD 钉 4 mA
 - 本机安装 Obsidian：见 `智库/本机安装说明.md`
 
 主人日常**不必**再说「今天养××」；只有想加餐某个主题时再说一声即可。
