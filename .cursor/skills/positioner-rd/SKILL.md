@@ -231,6 +231,10 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 - **手操器组态不中断定位 ≠ 本地磁棒会 DEVICE BUSY**：HART 手操器叠在 4–20 mA 上读写，不打断阀定位。磁棒进 Z 打断的是 LCD 值班画面；手操器顶行 DEVICE BUSY 例=正在做本地调节。LINE BUSY 才是线上还有别的主设备。不要把「不中断」套到 Auto Setup。
 - **Password 三层 ≠ W2**：引言 / 维护组只有广告句，没有三档怎么设 → skip，禁止发明口令或命令号。写保护仍是主板 W2 DOWN。不要抄 FY400 的 W1/W2 对调表。
 - 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
+## HART / 台架默认（2026-12-22）
+- **CMD NOT IMPLEMENTED ≠ NO RESPONSE**：手操器顶行 CMD NOT IMPLEMENTED = 组态器与定位器软件版本不匹配（本手册 3.XX），HART 已通。NO RESPONSE = 没回包（没电/反接/MD 当单机扫/电池低于 9 V）。表 5.1 NO RESPONSE TO INPUT SIGNAL 是阀不跟 4–20 mA，不是 HART 没回包。
+- **HART 双主 primary/secondary ≠ 多点 MD**：双主 = 同一环最多两个主机（DCS 主站、手操器副站），点对点地址 0 也能双主。多点 = 多台从机、地址 1–15、屏显 MD、电流钉约 4 mA。LINE BUSY 是第二个主设备占线，不是 MD。主站地址比特缺官方数字则 skip。
+- 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
 ## 选型分层（2026-10-10）
 
 - 调节阀阀座例行泄漏（GB/T 17213.4 / IEC 60534-4）≠ 切断阀压力试验（GB/T 13927-2022 / GB/T 26480-2011 / API 598）≠ 填料逸散（型式 40079 / 出厂 26481）≠ 防火型式试验（国标 26479-2011 仍采 ISO 10497:2010）
