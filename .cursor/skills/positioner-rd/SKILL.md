@@ -347,3 +347,6 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 ## 仿真视频成片（2026-12-16）
 - **Community 观众帖 Hold all ≠ 成片评论 Hold all**：成片 Hold all 扣观看页留言（10-25）；Community Hold all 在 Content controls → Posts in your Community，扣订户自己发的帖（None/Basic/Hold all，没有 Strict）。审核在 Studio → Community → Viewer posts → Held，不是 Comments Held
 - **订户发帖最短天数 ≠ 未列出观看门槛**：Community 发帖默认订满 1 天；未列出有链接就能看、不需要 Google 账号。不要开 Community 当「订户才能看培训片」。细则在 `智库/视频制作/`
+## 仿真视频成片（2026-12-23）
+- **Community 发帖天数 ≠ 成片 Who can comment**：Community 发帖最短时间在 Content controls，默认 1 天；成片仅订户可评是单条 Comments and ratings，四档 Any duration / 1 hour / 1 day / 1 week，不能当频道总默认。不要把 1 小时抄到 Community。
+- **Community approved user ≠ 成片 approved users**：成片 approved user 是留言自动上、绕开屏蔽词/链接（Always approve）；Community approved user 是帖菜单里发帖免审。官方没写同一份名单。工业讲解两边都不要加。细则在 `智库/视频制作/`
