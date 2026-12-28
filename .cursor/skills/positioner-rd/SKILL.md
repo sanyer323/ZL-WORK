@@ -239,6 +239,10 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 - **CMD NOT IMPLEMENTED ≠ NO RESPONSE**：手操器顶行 CMD NOT IMPLEMENTED = 组态器与定位器软件版本不匹配（本手册 3.XX），HART 已通。NO RESPONSE = 没回包（没电/反接/MD 当单机扫/电池低于 9 V）。表 5.1 NO RESPONSE TO INPUT SIGNAL 是阀不跟 4–20 mA，不是 HART 没回包。
 - **HART 双主 primary/secondary ≠ 多点 MD**：双主 = 同一环最多两个主机（DCS 主站、手操器副站），点对点地址 0 也能双主。多点 = 多台从机、地址 1–15、屏显 MD、电流钉约 4 mA。LINE BUSY 是第二个主设备占线，不是 MD。主站地址比特缺官方数字则 skip。
 - 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
+## HART / 台架默认（2026-12-28）
+- **PARITY/FRAMING ≠ NO RESPONSE**：表 5.2 左栏 PARITY ERROR / OVERRUN ERROR / CHECK SUM ERROR / FRAMING ERROR 四行，右栏是一个合并共用原因格（线电阻、噪声或纹波、信号电平低、接口损坏、组态器低于 9 V）。NO RESPONSE 单独一格，另有没电、没接上或损坏、多点却用单机访问、极性接反。摘录把五条写在 PARITY 下面是抽出顺序。不要拆共用格，不要写成逐步排故。
+- **Burst 突发 ≠ 请求-应答**：FY301ME 没有 Burst → 仍 skip。不要用 FieldComm「默认请求–应答 / Burst 可选」补 FY301，不要发明步骤。
+- 细则在 `智库/工业产品-定位器/`；命令表仍不进 Skill，不空建 `hart-fy301.md`
 ## 选型分层（2026-10-10）
 
 - 调节阀阀座例行泄漏（GB/T 17213.4 / IEC 60534-4）≠ 切断阀压力试验（GB/T 13927-2022 / GB/T 26480-2011 / API 598）≠ 填料逸散（型式 40079 / 出厂 26481）≠ 防火型式试验（国标 26479-2011 仍采 ISO 10497:2010）
