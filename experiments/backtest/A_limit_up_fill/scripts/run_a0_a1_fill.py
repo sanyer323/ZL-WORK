@@ -386,9 +386,12 @@ def main() -> int:
     df = pd.read_parquet(data_path)
     symbols = sorted(df["symbol"].unique().tolist())
 
+    # Fake dry-run windows stay on the synthetic 2021-2024 sample.
+    # params.oos_split in_sample/holdout are proposed real-data dates; do not use them here.
+    # Keep oos so RUN_META can still copy oos_split.rule.
     oos = params.get("oos_split") or {}
-    is_a, is_b = parse_range(oos.get("in_sample", "2021-01-01 .. 2023-12-31"))
-    ho_a, ho_b = parse_range(oos.get("holdout", "2024-01-01 .. 2024-09-30"))
+    is_a, is_b = parse_range(fake.get("in_sample", "2021-01-01 .. 2023-12-31"))
+    ho_a, ho_b = parse_range(fake.get("holdout", "2024-01-01 .. 2024-09-30"))
     ho_b = fake.get("holdout_end", ho_b)
 
     costs = params.get("costs") or {}
