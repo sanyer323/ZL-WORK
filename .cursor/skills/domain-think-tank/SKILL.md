@@ -162,7 +162,8 @@ AI 在**打开的对话里**不会 24 小时自己上网；要持续养，用 **
 - 周二（2026-12-08）：温度 trim/K1 已有则优先补 **菜单 security position ≠ 断电气口 OUT1/OUT2** 或 **本地 DISPLAY 双显 ≠ Monitoring 20 项**，不重抄温度 trim / 压力 trim / 65000
 - 周二（2026-12-15）：security position/DISPLAY 已有则优先补 **手操器组态不中断定位 ≠ 本地磁棒会 DEVICE BUSY** 或 **Password 三层 ≠ W2**（缺逐步则 skip），不重抄 OUT1/OUT2 / 双显四档 / 20 项
 - 周二（2026-12-22）：DEVICE BUSY/Password 已有则优先补 **CMD NOT IMPLEMENTED ≠ NO RESPONSE** 或 **HART 双主 primary/secondary ≠ 多点 MD**（缺逐步则 skip），不重抄 Password / DEVICE BUSY / W2 针脚
-- 周二（2026-12-29）：CMD NOT IMPLEMENTED/双主已有；**PARITY/FRAMING ≠ NO RESPONSE**已补（表 5.2 共用原因格 ≠ NO RESPONSE 单独原因格），不再列为优先待补。**Burst 突发 ≠ 请求-应答**仍 skip（FY301ME 摘录/PDF/中文摘录都没有 Burst，缺逐步）。不重抄 3.XX / 双主 / MD 钉 4 mA
+- 周二（2026-12-29）：CMD NOT IMPLEMENTED/双主已有；**PARITY/FRAMING ≠ NO RESPONSE**已补（表 5.2 共用原因格 ≠ NO RESPONSE 单独原因格），不再列为优先待补。**Burst 突发 ≠ 请求-应答**仍 skip（FY301ME 摘录/PDF/中文摘录都没有 Burst，缺逐步）。本轮升 **TAG 8 ≠ DESCRIPTION 16 ≠ MESSAGE 32 ≠ UNIQUE ID ≠ 轮询地址** 与 **DEVICE INFORMATION 出厂只读 ≠ 用户 TAG**（MESSAGE 32 ≠ HART 6 Long Tag）。不重抄 3.XX / 双主 / MD 钉 4 mA / PARITY 共用格
+- 周二（2027-01-05）：TAG/UNIQUE ID 已有则优先补 **CONTROL LOOP SHOULD BE IN MANUAL ≠ 阀不跟电流 / NO RESPONSE** 或 **量程 TOO HIGH/TOO LOW / SPAN TOO SMALL ≠ PARITY**（缺逐步则 skip），不重抄 TAG 字数 / UNIQUE ID / Long Tag / PARITY 共用格
 - 本机安装 Obsidian：见 `智库/本机安装说明.md`
 
 主人日常**不必**再说「今天养××」；只有想加餐某个主题时再说一声即可。
