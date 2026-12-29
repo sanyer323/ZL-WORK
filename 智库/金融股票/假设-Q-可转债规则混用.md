@@ -58,7 +58,7 @@
 # params.oos_split.*                      写死四日期并冻结；禁 holdout 反调
 # 拉数前冻结；禁 holdout / 事后改口 / 禁跑后改 fill_time·回转·板切日·首日沪深分列·转股可卖日·q1_convert_stock_same_day_sell·q1_rotation·missing_last_min_vwap_policy·cb_face_value·cb_lot_size·q0_unit_source·Y/G/N/Y2·主窗/oos
 
-tick = 0.01  # A 股可转债价格最小变动默认；基金 0.001 不进本页
+tick = 0.001  # 可转债最小价位 0.001 元；不要套股票 0.01
 fill_time = "next_open"
 asof_check_date = "2026-10-26"
 cb_limit_cut_date = "2022-08-01"
@@ -167,7 +167,7 @@ def forbid_copy_sh_first_day_to_sz(exch, using_sh_first_day_board):
 
 **`params.missing_last_min_vwap_policy`（写死；拉数前冻结；禁双挂）**：`skip_first_day_close_leg`。与 §6「无 last_min_vwap 字段时沪市首日收盘诊断 skip」同向；**禁止**无字段时静默用 `auction_1457` 标 Q2；**禁止**双挂 `fallback_official_close_tagged`。枚举另有 `fallback_official_close_tagged`（须打 mech/来源标签且禁止把 fallback 当成 `last_min_vwap` 诚实源），本页不用。
 
-**`params.cb_face_value` / `params.cb_lot_size` / `params.q0_unit_source`（写死；拉数前冻结）**：`cb_face_value=100`（元）、`cb_lot_size=10`（张/手）、`q0_unit_source=stock_share_lot`（天真组用股票 100 股一手规则混用，暴露执行鸿沟）。枚举另有 `cb_native_lot`（Q0 仍用转债张），本页不选。**禁止**跑后因手数/面值换算改口；**禁止**把基金 0.001 tick 混进本页主结论（`tick=0.01` 仍写死）。
+**`params.cb_face_value` / `params.cb_lot_size` / `params.q0_unit_source`（写死；拉数前冻结）**：`cb_face_value=100`（元）、`cb_lot_size=10`（张/手）、`q0_unit_source=stock_share_lot`（天真组用股票 100 股一手规则混用，暴露执行鸿沟）。枚举另有 `cb_native_lot`（Q0 仍用转债张），本页不选。**禁止**跑后因手数/面值换算改口；不要把股票 0.01 元价位套到可转债（`tick=0.001` 仍写死）。
 
 ---
 
