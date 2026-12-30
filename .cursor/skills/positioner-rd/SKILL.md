@@ -366,3 +366,6 @@ description: 阀门定位器 / FY301 / HART 研发约定与坑。重要任务默
 ## 仿真视频成片（2026-12-23）
 - **Community 发帖天数 ≠ 成片 Who can comment**：Community 发帖最短时间在 Content controls，默认 1 天；成片仅订户可评是单条 Comments and ratings，四档 Any duration / 1 hour / 1 day / 1 week，不能当频道总默认。不要把 1 小时抄到 Community。
 - **Community approved user ≠ 成片 approved users**：成片 approved user 是留言自动上、绕开屏蔽词/链接（Always approve）；Community approved user 是帖菜单里发帖免审。官方没写同一份名单。工业讲解两边都不要加。细则在 `智库/视频制作/`
+## 仿真视频成片（2026-12-30）
+- **Community moderator ≠ Community approved user**：帖菜单 Add as moderator ≠ Add as approved user。管理员是徽章、扣帖进你的 Studio Held、藏用户，进不了 Studio；approved user 是发帖免审。加了管理员 ≠ 已经免审。工业讲解两边都不要加
+- **Managing moderator ≠ Standard moderator**：Managing 能加减 Standard、改屏蔽词；Standard 只能藏人和扣帖。加 Managing 只有频道主能做。Permissions 的 Manager ≠ Managing moderator（一个进 Studio，一个进不了）。细则在 `智库/视频制作/`
